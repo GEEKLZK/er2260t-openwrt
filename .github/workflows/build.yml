@@ -147,6 +147,14 @@ jobs:
           key: ${{ needs.resolve.outputs.repo }}-${{ needs.resolve.outputs.branch }}-tl-er2260t
           max-size: 2G
 
+      - name: 缓存源码包（加速重跑）
+        uses: actions/cache@v4
+        with:
+          path: openwrt/dl
+          key: dl-${{ needs.resolve.outputs.repo }}-${{ needs.resolve.outputs.branch }}-${{ needs.resolve.outputs.target }}-${{ github.run_id }}
+          restore-keys: |
+            dl-${{ needs.resolve.outputs.repo }}-${{ needs.resolve.outputs.branch }}-${{ needs.resolve.outputs.target }}-
+
       - name: 拉取源码
         env:
           R: ${{ needs.resolve.outputs.repo }}
@@ -229,6 +237,47 @@ jobs:
           echo "make -j$J"
           make -j"$J" V=s 2>&1 | tee build.log
           cp build.log "$GITHUB_WORKSPACE/build.log" || true
+
+      - name: 提取失败摘要
+        if: failure()
+        run: |
+          cd openwrt
+          {
+            echo "run=${{ github.run_number }} source=${{ needs.resolve.outputs.repo }}@${{ needs.resolve.outputs.commit }}"
+            echo "=== 错误行（grep）==="
+            grep -n -E "Error [0-9]+|error:|Makefile:[0-9]+: \*\*\*|No rule to make target|No such file|FAILED|collect2" build.log 2>/dev/null | tail -n 200 || true
+            echo
+            echo "=== make 失败点上下文 ==="
+            grep -n -B 12 -A 25 -E "make\[[0-9]+\]: \*\*\*" build.log 2>/dev/null | tail -n 200 || true
+            echo
+            echo "=== build.log 尾部 800 行 ==="
+            tail -n 800 build.log 2>/dev/null || true
+          } > ../last-failure.txt
+          wc -l ../last-failure.txt
+          echo "--- 前 40 行预览 ---"
+          sed -n '1,40p' ../last-failure.txt || true
+
+      - name: 把失败摘要提交回仓库
+        if: failure()
+        run: |
+          set +e
+          cd "$GITHUB_WORKSPACE"
+          mkdir -p build-failures
+          cp last-failure.txt build-failures/last-failure.txt
+          git config user.name  "ci-bot"
+          git config user.email "ci-bot@users.noreply.github.com"
+          git add build-failures/last-failure.txt
+          git commit -m "ci: 失败摘要 run #${{ github.run_number }}"
+          git push "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" HEAD:main
+
+      - name: 上传失败摘要
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-errors-${{ github.run_number }}
+          path: build-failures/last-failure.txt
+          retention-days: 30
+          if-no-files-found: ignore
 
       - name: 收集产物
         if: success()
