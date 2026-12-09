@@ -1,0 +1,60 @@
+#!/bin/sh
+#
+# Apply the TP-Link TL-ER2260T device port into an OpenWrt/lean qualcommax tree.
+#
+# Usage: ./apply-port.sh <openwrt-source-tree>
+#
+set -e
+
+TREE="${1:-.}"
+PORT_DIR="$(cd "$(dirname "$0")" && pwd)"
+
+if [ ! -d "$TREE/target/linux/qualcommax" ]; then
+	echo "[port] ERROR: $TREE has no target/linux/qualcommax" >&2
+	exit 1
+fi
+
+echo "[port] applying into $TREE"
+
+# 1. board DTS -> kernel dts dir (OpenWrt overlays target files/ into the kernel tree)
+DTS_SRC="$PORT_DIR/target/linux/qualcommax/files/arch/arm64/boot/dts/qcom/ipq8070-tl-er2260t.dts"
+DTS_DST="$TREE/target/linux/qualcommax/files/arch/arm64/boot/dts/qcom"
+mkdir -p "$DTS_DST"
+cp "$DTS_SRC" "$DTS_DST/"
+echo "[port] dts -> $DTS_DST/ipq8070-tl-er2260t.dts"
+
+# 1b. also drop a copy into dts/ if the tree keeps board DTS there
+DTS_DIR_SRC="$TREE/target/linux/qualcommax/dts"
+if [ -d "$DTS_DIR_SRC" ]; then
+	cp "$DTS_SRC" "$DTS_DIR_SRC/"
+	echo "[port] dts -> $DTS_DIR_SRC/ipq8070-tl-er2260t.dts"
+fi
+
+# 2. board.d helper (runs after 02_network, so it does not patch that file)
+BD_SRC="$PORT_DIR/target/linux/qualcommax/ipq807x/base-files/etc/board.d/09_er2260t.sh"
+BD_DST="$TREE/target/linux/qualcommax/ipq807x/base-files/etc/board.d"
+if [ -d "$BD_DST" ]; then
+	cp "$BD_SRC" "$BD_DST/"
+	chmod 755 "$BD_DST/09_er2260t.sh"
+	echo "[port] board.d -> $BD_DST/09_er2260t.sh"
+else
+	echo "[port] WARN: $BD_DST not found, network defaults will be wrong"
+fi
+
+# 3. device profile in image/ipq807x.mk (idempotent)
+MK="$TREE/target/linux/qualcommax/image/ipq807x.mk"
+if [ ! -f "$MK" ]; then
+	echo "[port] ERROR: $MK not found" >&2
+	exit 1
+fi
+if grep -q 'Device/tplink_tl-er2260t' "$MK"; then
+	echo "[port] device profile already present"
+else
+	printf '\n' >> "$MK"
+	cat "$PORT_DIR/device-block.mk" >> "$MK"
+	echo "[port] device profile appended to ipq807x.mk"
+fi
+
+# 4. sanity check
+grep -q 'TARGET_DEVICES += tplink_tl-er2260t' "$MK" || { echo "[port] ERROR: device not registered" >&2; exit 1; }
+echo "[port] OK"

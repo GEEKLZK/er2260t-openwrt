@@ -1,0 +1,10 @@
+# 本地临时文件
+_*.txt
+_*.err
+probe/
+out/
+build.log
+
+# 系统垃圾
+Thumbs.db
+.DS_Store
