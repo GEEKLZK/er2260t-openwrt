@@ -128,9 +128,14 @@ jobs:
           set -e
           df -h / | tail -1
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
-                      /usr/local/share/boost /opt/hostedtoolcache/CodeQL || true
+                      /usr/local/share/boost /opt/hostedtoolcache /usr/share/swift \
+                      /usr/local/aws-cli /usr/local/aws /usr/local/julia* \
+                      /usr/lib/jvm /usr/share/miniconda /opt/az || true
+          sudo apt-get -y purge -qq azure-cli google-chrome-stable firefox \
+                      powershell mono-devel libgl1-mesa-dri 2>/dev/null || true
           sudo apt-get clean
-          df -h / | tail -1
+          sudo rm -rf /var/lib/apt/lists/* || true
+          df -h /
 
       - name: 安装编译依赖
         run: |
@@ -233,6 +238,8 @@ jobs:
         run: |
           set -o pipefail
           cd openwrt
+          df -h / | tail -1
+          ( while true; do echo "$(date -Is) $(df -h / | tail -1)"; sleep 60; done ) > /tmp/df-monitor.log 2>&1 &
           J="${JOBS:-$(nproc)}"
           echo "make -j$J"
           make -j"$J" V=s 2>&1 | tee build.log
@@ -252,6 +259,15 @@ jobs:
             echo
             echo "=== build.log 尾部 800 行 ==="
             tail -n 800 build.log 2>/dev/null || true
+            echo
+            echo "=== 磁盘监控（每分钟）==="
+            tail -n 80 /tmp/df-monitor.log 2>/dev/null || true
+            echo
+            echo "=== 当前磁盘 ==="
+            df -h / || true
+            echo
+            echo "=== dmesg 尾部（看 OOM / IO 错误）==="
+            dmesg 2>/dev/null | tail -n 40 || true
           } > ../last-failure.txt
           wc -l ../last-failure.txt
           echo "--- 前 40 行预览 ---"
