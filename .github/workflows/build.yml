@@ -218,6 +218,16 @@ jobs:
 
           make defconfig
 
+          # qca-mcs(2023) 调用内核 6.15+ 已移除的 try_to_del_timer_sync()，编译必失败；
+          # 它是可选模块，kmod-qca-nss-ecm 只在其被选中时才软依赖，故强制关闭。
+          scripts/config --file .config --disable PACKAGE_kmod-qca-mcs || true
+          make defconfig
+          if grep -q "^CONFIG_PACKAGE_kmod-qca-mcs=y" .config; then
+            echo "::error::kmod-qca-mcs 仍被选中，构建会失败"
+            grep -n "qca-mcs" .config || true
+            exit 1
+          fi
+
           if ! grep -q "^CONFIG_TARGET_${T}_${S}_DEVICE_${P}=y" .config; then
             echo "::error::target 选择未生效"
             grep -n "^CONFIG_TARGET_.*DEVICE" .config | head -20 || true
