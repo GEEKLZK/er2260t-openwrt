@@ -220,13 +220,22 @@ jobs:
 
           # qca-mcs(2023) 调用内核 6.15+ 已移除的 try_to_del_timer_sync()，编译必失败；
           # 它是可选模块，kmod-qca-nss-ecm 只在其被选中时才软依赖，故强制关闭。
+          # qca-nss-crypto 在 6.18 上找不到 nss_api_if.h（nss-drv 的头文件安装路径不匹配），
+          # macsec / cfi-cryptoapi 会连带拉进 crypto，均为可选加速模块，一并关闭。
           scripts/config --file .config --disable PACKAGE_kmod-qca-mcs || true
+          scripts/config --file .config --disable PACKAGE_qca-nss-crypto || true
+          scripts/config --file .config --disable PACKAGE_kmod-qca-nss-cfi-cryptoapi || true
+          scripts/config --file .config --disable PACKAGE_kmod-qca-nss-macsec || true
           make defconfig
-          if grep -q "^CONFIG_PACKAGE_kmod-qca-mcs=y" .config; then
-            echo "::error::kmod-qca-mcs 仍被选中，构建会失败"
-            grep -n "qca-mcs" .config || true
-            exit 1
-          fi
+          for bad in kmod-qca-mcs qca-nss-crypto kmod-qca-nss-cfi-cryptoapi kmod-qca-nss-macsec; do
+            if grep -q "^CONFIG_PACKAGE_${bad}=y" .config; then
+              echo "::error::${bad} 仍被选中，构建很可能失败"
+              grep -n "${bad}" .config || true
+              exit 1
+            fi
+          done
+          echo "=== 仍启用的 qca/nss 包 ==="
+          grep -E "^CONFIG_PACKAGE_(kmod-)?qca|^CONFIG_PACKAGE_qca-ssdk|^CONFIG_PACKAGE_kmod-nss" .config || true
 
           if ! grep -q "^CONFIG_TARGET_${T}_${S}_DEVICE_${P}=y" .config; then
             echo "::error::target 选择未生效"
