@@ -1,152 +1,151 @@
-run=7 source=coolsnowwolf/lede@d66300c9 2026-12-09
+run=8 source=coolsnowwolf/lede@d66300c9 2026-12-09
 === 错误行（grep）===
 6784:bash: line 1: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/ninja: No such file or directory
-16806:-- Installing: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/share/cmake-3.31/Help/variable/CTEST_CUSTOM_MAXIMUM_FAILED_TEST_OUTPUT_SIZE.rst
+17668:-- Installing: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/share/cmake-3.31/Help/variable/CTEST_CUSTOM_MAXIMUM_FAILED_TEST_OUTPUT_SIZE.rst
 29881:install-info: No such file or directory for /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/share/info/automake.info
 29883:install-info: No such file or directory for /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/share/info/automake-history.info
-30000:make[4]: *** [GNUmakefile:108: abort-due-to-no-makefile] Error 1
-30002:make[3]: [Makefile:72: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4/.prepared204c61f1998067a66d3ef55e234e7bdf_6664517399ebbbc92a37c5bb081b5c53] Error 2 (ignored)
-30007:make[4]: *** [GNUmakefile:108: abort-due-to-no-makefile] Error 1
-30010:make[3]: [Makefile:73: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4/.prepared204c61f1998067a66d3ef55e234e7bdf_6664517399ebbbc92a37c5bb081b5c53] Error 2 (ignored)
+30003:make[4]: *** [GNUmakefile:108: abort-due-to-no-makefile] Error 1
+30005:make[3]: [Makefile:72: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4/.preparedb0545adf9875692c8eda04a055c26f52_6664517399ebbbc92a37c5bb081b5c53] Error 2 (ignored)
+30010:make[4]: *** [GNUmakefile:108: abort-due-to-no-makefile] Error 1
+30012:make[3]: [Makefile:73: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4/.preparedb0545adf9875692c8eda04a055c26f52_6664517399ebbbc92a37c5bb081b5c53] Error 2 (ignored)
 30017:error: pathspec 'gl-mod/bootstrap' did not match any file(s) known to git
 30019:error: pathspec 'gl-mod/bootstrap' did not match any file(s) known to git
 30645:install-info: No such file or directory for /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/share/info/libtool.info
-46464:cat: ../lib/libeu.manifest: No such file or directory
-46465:cat: ../lib/libeu.manifest: No such file or directory
-46490:cat: ../libdwfl/libdwfl.manifest: No such file or directory
-46491:cat: ../libdwfl_stacktrace/libdwfl_stacktrace.manifest: No such file or directory
-46492:cat: ../libdwelf/libdwelf.manifest: No such file or directory
-46493:cat: ../libebl/libebl.manifest: No such file or directory
-46494:cat: ../backends/libebl_backends.manifest: No such file or directory
-46495:cat: ../libcpu/libcpu.manifest: No such file or directory
-46496:cat: ../lib/libeu.manifest: No such file or directory
-46497:cat: ../libelf/libelf.manifest: No such file or directory
-46505:rmdir: failed to remove '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include/elfutils': No such file or directory
-46506:make[5]: *** [Makefile:3603: uninstall] Error 1
-46507:make[4]: *** [Makefile:2300: uninstall-recursive] Error 1
-46509:make[3]: [Makefile:140: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/elfutils-0.196/.configured] Error 2 (ignored)
-46559:cat: ../lib/libeu.manifest: No such file or directory
-46560:cat: ../lib/libeu.manifest: No such file or directory
-47155:cat: ../libdwfl/libdwfl.manifest: No such file or directory
-47156:cat: ../libdwfl_stacktrace/libdwfl_stacktrace.manifest: No such file or directory
-47157:cat: ../libdwelf/libdwelf.manifest: No such file or directory
-47158:cat: ../libebl/libebl.manifest: No such file or directory
-47159:cat: ../backends/libebl_backends.manifest: No such file or directory
-47161:cat: ../libcpu/libcpu.manifest: No such file or directory
-47162:cat: ../lib/libeu.manifest: No such file or directory
-47163:cat: ../libelf/libelf.manifest: No such file or directory
-57073:make[5]: [Makefile:396: docs] Error 1 (ignored)
-57126:make[4]: [Makefile:399: install-doc-libs] Error 1 (ignored)
-74475:checking for collect2 libraries... ccache /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/g++ -x c++    -I. -I. -I./config -include ./defs.h -DLOCALEDIR="\"/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/share/locale\"" -DHAVE_CONFIG_H -I./../include/opcode -I../bfd -I./../bfd -I./../include -I./../readline/readline/.. -I./../zlib -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -pthread -I../libdecnumber -I./../libdecnumber  -I./../gnulib/import -I../gnulib/import -I./.. -I.. -I./../libbacktrace/ -I../libbacktrace/ -DTUI=1 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include    -I./.. -pthread  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include   -Wall -Wpointer-arith -Wno-unused -Wunused-value -Wunused-variable -Wunused-function -Wno-switch -Wno-char-subscripts -Wempty-body -Wunused-but-set-parameter -Wunused-but-set-variable -Wno-sign-compare -Wno-error=maybe-uninitialized -Wno-mismatched-tags -Wsuggest-override -Wimplicit-fallthrough=5 -Wduplicated-cond -Wshadow=local -Wdeprecated-copy -Wdeprecated-copy-dtor -Wredundant-move -Wmissing-declarations -Wstrict-null-sentinel -Wformat -Wformat-nonliteral  -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include      -c -o displaced-stepping.o -MT displaced-stepping.o -MMD -MP -MF ./.deps/displaced-stepping.Tpo displaced-stepping.c
-75780:cp: cannot stat '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gdb-15.2/gdb/data-directory/python': No such file or directory
-75781:make[3]: [Makefile:84: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/stamp/.gdb_installed] Error 1 (ignored)
-76258:g++  -fno-PIE -c  -DTARGET_MACHINE=\"aarch64-openwrt-linux-musl\" -DTARGET_SYSTEM_ROOT=\"/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl\" -DTARGET_SYSTEM_ROOT_RELOCATABLE -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe   -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE   -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Wconditionally-supported -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -I. -I. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcpp/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcody -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber/dpd -I../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libbacktrace   -o collect2.o -MT collect2.o -MMD -MP -MF ./.deps/collect2.TPo /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.cc
-76259:g++  -fno-PIE -c   -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe   -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE   -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Wconditionally-supported -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -I. -I. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcpp/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcody -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber/dpd -I../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libbacktrace   -o collect2-aix.o -MT collect2-aix.o -MMD -MP -MF ./.deps/collect2-aix.TPo /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2-aix.cc
-76260:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.cc: In function 'void scan_prog_file(const char*, scanpass, scanfilter)':
-76261:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.cc:2397:21: warning: format not a string literal and no format arguments [-Wformat-security]
-76403:g++ -no-pie   -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe   -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE   -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Wconditionally-supported -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -static-libstdc++ -static-libgcc  -o Tcollect2 \
-76404:	collect2.o collect2-aix.o vec.o ggc-none.o collect-utils.o file-find.o hash-table.o selftest.o libcommon.a ../libcpp/libcpp.a   ../libbacktrace/.libs/libbacktrace.a ../libiberty/libiberty.a ../libdecnumber/libdecnumber.a  
-76405:mv -f Tcollect2 collect2
-77473:for file in  collect2 ..; do \
+45052:cat: ../lib/libeu.manifest: No such file or directory
+45053:cat: ../lib/libeu.manifest: No such file or directory
+45073:cat: ../libdwfl/libdwfl.manifest: No such file or directory
+45074:cat: ../libdwfl_stacktrace/libdwfl_stacktrace.manifest: No such file or directory
+45075:cat: ../libdwelf/libdwelf.manifest: No such file or directory
+45076:cat: ../libebl/libebl.manifest: No such file or directory
+45077:cat: ../backends/libebl_backends.manifest: No such file or directory
+45078:cat: ../libcpu/libcpu.manifest: No such file or directory
+45079:cat: ../lib/libeu.manifest: No such file or directory
+45080:cat: ../libelf/libelf.manifest: No such file or directory
+45087:rmdir: failed to remove '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include/elfutils': No such file or directory
+45088:make[5]: *** [Makefile:3603: uninstall] Error 1
+45092:make[4]: *** [Makefile:2300: uninstall-recursive] Error 1
+45094:make[3]: [Makefile:140: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/elfutils-0.196/.configured] Error 2 (ignored)
+45137:cat: ../lib/libeu.manifest: No such file or directory
+45138:cat: ../lib/libeu.manifest: No such file or directory
+45715:cat: ../libdwfl/libdwfl.manifest: No such file or directory
+45716:cat: ../libdwfl_stacktrace/libdwfl_stacktrace.manifest: No such file or directory
+45717:cat: ../libdwelf/libdwelf.manifest: No such file or directory
+45718:cat: ../libebl/libebl.manifest: No such file or directory
+45719:cat: ../backends/libebl_backends.manifest: No such file or directory
+45720:cat: ../libcpu/libcpu.manifest: No such file or directory
+45721:cat: ../lib/libeu.manifest: No such file or directory
+45722:cat: ../libelf/libelf.manifest: No such file or directory
+57318:make[5]: [Makefile:396: docs] Error 1 (ignored)
+57396:make[4]: [Makefile:399: install-doc-libs] Error 1 (ignored)
+74448:checking for collect2 libraries... g++  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/libcpp -I. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/libcpp/../include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/libcpp/include  -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe   -W -Wall -Wno-narrowing -Wwrite-strings -Wmissing-format-attribute -pedantic -Wno-long-long  -fno-exceptions -fno-rtti -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/libcpp -I. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/libcpp/../include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/libcpp/include    -c -o init.o -MT init.o -MMD -MP -MF .deps/init.Tpo /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/libcpp/init.cc
+75825:cp: cannot stat '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gdb-15.2/gdb/data-directory/python': No such file or directory
+75826:make[3]: [Makefile:84: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/stamp/.gdb_installed] Error 1 (ignored)
+76253:g++  -fno-PIE -c  -DTARGET_MACHINE=\"aarch64-openwrt-linux-musl\" -DTARGET_SYSTEM_ROOT=\"/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl\" -DTARGET_SYSTEM_ROOT_RELOCATABLE -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe   -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE   -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Wconditionally-supported -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -I. -I. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcpp/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcody -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber/dpd -I../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libbacktrace   -o collect2.o -MT collect2.o -MMD -MP -MF ./.deps/collect2.TPo /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.cc
+76254:g++  -fno-PIE -c   -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe   -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE   -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Wconditionally-supported -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -I. -I. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcpp/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcody -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber/dpd -I../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libbacktrace   -o collect2-aix.o -MT collect2-aix.o -MMD -MP -MF ./.deps/collect2-aix.TPo /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2-aix.cc
+76256:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.cc: In function 'void scan_prog_file(const char*, scanpass, scanfilter)':
+76257:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.cc:2397:21: warning: format not a string literal and no format arguments [-Wformat-security]
+76399:g++ -no-pie   -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe   -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE   -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Wconditionally-supported -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -static-libstdc++ -static-libgcc  -o Tcollect2 \
+76400:	collect2.o collect2-aix.o vec.o ggc-none.o collect-utils.o file-find.o hash-table.o selftest.o libcommon.a ../libcpp/libcpp.a   ../libbacktrace/.libs/libbacktrace.a ../libiberty/libiberty.a ../libdecnumber/libdecnumber.a  
+76401:mv -f Tcollect2 collect2
+77462:for file in  collect2 ..; do \
 77590:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/install -c -m 644 /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2-aix.h /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/gcc/aarch64-openwrt-linux-musl/13.3.0/plugin/include/collect2-aix.h
 77591:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/install -c -m 644 /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.h /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/gcc/aarch64-openwrt-linux-musl/13.3.0/plugin/include/collect2.h
 78700:Applying /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/target/linux/generic/pending-6.18/671-net-provide-defines-for-_POLICY_FAILED-until-all-cod.patch using plaintext: 
-97059:checking for collect2 libraries... none required
-98745:g++  -fno-PIE -c  -DTARGET_MACHINE=\"aarch64-openwrt-linux-musl\"  -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe     -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE   -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Wconditionally-supported -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -I. -I. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcpp/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcody -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber/dpd -I../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libbacktrace   -o collect2.o -MT collect2.o -MMD -MP -MF ./.deps/collect2.TPo /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.cc
-98746:g++  -fno-PIE -c   -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe     -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE   -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Wconditionally-supported -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -I. -I. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcpp/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcody -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber/dpd -I../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libbacktrace   -o collect2-aix.o -MT collect2-aix.o -MMD -MP -MF ./.deps/collect2-aix.TPo /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2-aix.cc
-98748:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.cc: In function 'void scan_prog_file(const char*, scanpass, scanfilter)':
-98749:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.cc:2397:21: warning: format not a string literal and no format arguments [-Wformat-security]
-98824:g++ -no-pie   -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe     -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE   -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Wconditionally-supported -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -static-libstdc++ -static-libgcc  -o Tcollect2 \
-98825:	collect2.o collect2-aix.o vec.o ggc-none.o collect-utils.o file-find.o hash-table.o selftest.o libcommon.a ../libcpp/libcpp.a   ../libbacktrace/.libs/libbacktrace.a ../libiberty/libiberty.a ../libdecnumber/libdecnumber.a  
-98826:mv -f Tcollect2 collect2
-98913:cc1: error: no include path in which to search for stdc-predef.h
-101066:make[6]: [Makefile:1819: aarch64-openwrt-linux-musl/bits/largefile-config.h] Error 1 (ignored)
-101067:make[6]: [Makefile:1820: aarch64-openwrt-linux-musl/bits/largefile-config.h] Error 1 (ignored)
-102690:for file in  collect2 ..; do \
-102856:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/install -c -m 644 /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2-aix.h /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/gcc/aarch64-openwrt-linux-musl/13.3.0/plugin/include/collect2-aix.h
-102857:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/install -c -m 644 /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.h /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/gcc/aarch64-openwrt-linux-musl/13.3.0/plugin/include/collect2.h
-104221:Applying /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/target/linux/generic/pending-6.18/671-net-provide-defines-for-_POLICY_FAILED-until-all-cod.patch using plaintext: 
-118157:curl: (22) The requested URL returned error: 404
-118163:curl: (22) The requested URL returned error: 404
-118171:curl: (22) The requested URL returned error: 404
-118180:curl: (22) The requested URL returned error: 404
-118186:curl: (22) The requested URL returned error: 404
-122914:mv: cannot stat '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/hostpkg/lib/libreadline.a': No such file or directory
-122915:make[4]: [Makefile:261: install-static] Error 1 (ignored)
-122924:mv: cannot stat '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/hostpkg/lib/libhistory.a': No such file or directory
-122925:make[4]: [Makefile:264: install-static] Error 1 (ignored)
-124202:bash: line 1: echo: write error: Broken pipe
-141465:  100 |         fprintf(stderr,"internal error: len %d %% %d\n",req.length,
-152654:cat: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/qca-ssdk-2025-05-30-446db12b/src_list.dep: No such file or directory
-152844:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/dropbear-2026.94/ipkg-aarch64_cortex-a53/dropbear/etc/dropbear/authorized_keys': No such file or directory
-152845:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/dropbear-2026.94/ipkg-aarch64_cortex-a53/dropbear/etc/dropbear/dropbear_ecdsa_host_key': No such file or directory
-152846:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/dropbear-2026.94/ipkg-aarch64_cortex-a53/dropbear/etc/dropbear/dropbear_ed25519_host_key': No such file or directory
-152847:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/dropbear-2026.94/ipkg-aarch64_cortex-a53/dropbear/etc/dropbear/dropbear_rsa_host_key': No such file or directory
-155062:bash: line 1: echo: write error: Broken pipe
-160457:curl: (22) The requested URL returned error: 404
-160466:curl: (22) The requested URL returned error: 404
-160476:curl: (22) The requested URL returned error: 404
-160845:cat: write error: Broken pipe
-160846:cat: write error: Broken pipe
-171353:mv: cannot stat '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/readline-8.3/ipkg-install/usr/lib/libreadline.a': No such file or directory
-171354:make[4]: [Makefile:261: install-static] Error 1 (ignored)
-171358:mv: cannot stat '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/readline-8.3/ipkg-install/usr/lib/libhistory.a': No such file or directory
-171359:make[4]: [Makefile:264: install-static] Error 1 (ignored)
-172648:find: 'build': No such file or directory
-172650:find: 'build': No such file or directory
-172652:find: 'build': No such file or directory
-172665:find: 'build': No such file or directory
-172666:make[6]: [Makefile:2606: clean-retain-profile] Error 1 (ignored)
-179120:checking for HTML support in groff... groff: fatal error: cannot load 'DESC' description file for device 'html' (try installing the 'groff' package?)
-188675:grep: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/fullconenat-nft-2023-05-17-07d93b62/./Module.symvers: No such file or directory
-188676:sed: can't read /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/fullconenat-nft-2023-05-17-07d93b62/./modules.order: No such file or directory
-203834:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/mtd-utils-2.3.1/ipkg-aarch64_cortex-a53/ubi-utils/etc/config/ubihealthd': No such file or directory
-204146:Applying ./patches/180-drop_FAILED_POLICY.patch using plaintext: 
-206149:nss_qdisc/nss_qdisc_stats.c:85:43: error: implicit declaration of function 'from_timer'; did you mean 'mod_timer'? [-Werror=implicit-function-declaration]
-206172:nss_qdisc/nss_qdisc_stats.c:85:64: error: 'stats_get_timer' undeclared (first use in this function)
-206177:nss_qdisc/nss_qdisc_stats.c:493:13: error: implicit declaration of function 'del_timer'; did you mean 'add_timer'? [-Werror=implicit-function-declaration]
-206184:make[8]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/scripts/Makefile.build:287: nss_qdisc/nss_qdisc_stats.o] Error 1
-206185:make[7]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/scripts/Makefile.build:544: nss_qdisc] Error 2
-206186:make[6]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/Makefile:2051: .] Error 2
-206187:make[5]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/Makefile:248: __sub-make] Error 2
-206189:make[4]: *** [Makefile:248: __sub-make] Error 2
-206191:make[3]: *** [Makefile:601: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/qca-nss-clients-2024-09-11-51be82d4/.built] Error 2
-206195:make[2]: *** [package/Makefile:171: package/qca/qca-nss-clients/compile] Error 1
-207564:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3/ipkg-aarch64_cortex-a53/ppp/etc/ppp/ip-down': No such file or directory
-207565:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3/ipkg-aarch64_cortex-a53/ppp/etc/ppp/ip-up': No such file or directory
-207566:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3/ipkg-aarch64_cortex-a53/ppp/etc/ppp/ipv6-down': No such file or directory
-207567:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3/ipkg-aarch64_cortex-a53/ppp/etc/ppp/ipv6-up': No such file or directory
-210611:make[1]: *** [package/Makefile:165: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.package_compile] Error 2
-210613:make: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/include/toplevel.mk:231: world] Error 2
+97058:checking for collect2 libraries... none required
+98744:g++  -fno-PIE -c  -DTARGET_MACHINE=\"aarch64-openwrt-linux-musl\"  -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe     -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE   -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Wconditionally-supported -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -I. -I. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcpp/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcody -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber/dpd -I../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libbacktrace   -o collect2.o -MT collect2.o -MMD -MP -MF ./.deps/collect2.TPo /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.cc
+98745:g++  -fno-PIE -c   -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe     -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE   -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Wconditionally-supported -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -I. -I. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcpp/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libcody -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libdecnumber/dpd -I../libdecnumber -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/../libbacktrace   -o collect2-aix.o -MT collect2-aix.o -MMD -MP -MF ./.deps/collect2-aix.TPo /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2-aix.cc
+98746:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.cc: In function 'void scan_prog_file(const char*, scanpass, scanfilter)':
+98747:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.cc:2397:21: warning: format not a string literal and no format arguments [-Wformat-security]
+98823:g++ -no-pie   -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -pipe     -DIN_GCC  -DCROSS_DIRECTORY_STRUCTURE   -fno-exceptions -fno-rtti -fasynchronous-unwind-tables -W -Wall -Wno-narrowing -Wwrite-strings -Wcast-qual -Wmissing-format-attribute -Wconditionally-supported -Woverloaded-virtual -pedantic -Wno-long-long -Wno-variadic-macros -Wno-overlength-strings   -DHAVE_CONFIG_H -static-libstdc++ -static-libgcc  -o Tcollect2 \
+98824:	collect2.o collect2-aix.o vec.o ggc-none.o collect-utils.o file-find.o hash-table.o selftest.o libcommon.a ../libcpp/libcpp.a   ../libbacktrace/.libs/libbacktrace.a ../libiberty/libiberty.a ../libdecnumber/libdecnumber.a  
+98825:mv -f Tcollect2 collect2
+98912:cc1: error: no include path in which to search for stdc-predef.h
+101065:make[6]: [Makefile:1819: aarch64-openwrt-linux-musl/bits/largefile-config.h] Error 1 (ignored)
+101066:make[6]: [Makefile:1820: aarch64-openwrt-linux-musl/bits/largefile-config.h] Error 1 (ignored)
+102701:for file in  collect2 ..; do \
+102865:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/install -c -m 644 /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2-aix.h /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/gcc/aarch64-openwrt-linux-musl/13.3.0/plugin/include/collect2-aix.h
+102866:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/install -c -m 644 /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/gcc-13.3.0/gcc/collect2.h /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/lib/gcc/aarch64-openwrt-linux-musl/13.3.0/plugin/include/collect2.h
+104220:Applying /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/target/linux/generic/pending-6.18/671-net-provide-defines-for-_POLICY_FAILED-until-all-cod.patch using plaintext: 
+112304:cat: write error: Broken pipe
+112305:cat: write error: Broken pipe
+118179:curl: (22) The requested URL returned error: 404
+118190:curl: (22) The requested URL returned error: 404
+118198:curl: (22) The requested URL returned error: 404
+118209:curl: (22) The requested URL returned error: 404
+118218:curl: (22) The requested URL returned error: 404
+122313:mv: cannot stat '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/hostpkg/lib/libreadline.a': No such file or directory
+122314:make[4]: [Makefile:261: install-static] Error 1 (ignored)
+122320:mv: cannot stat '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/hostpkg/lib/libhistory.a': No such file or directory
+122321:make[4]: [Makefile:264: install-static] Error 1 (ignored)
+125729:bash: line 1: echo: write error: Broken pipe
+141340:  100 |         fprintf(stderr,"internal error: len %d %% %d\n",req.length,
+152479:cat: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/qca-ssdk-2025-05-30-446db12b/src_list.dep: No such file or directory
+153222:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/dropbear-2026.94/ipkg-aarch64_cortex-a53/dropbear/etc/dropbear/authorized_keys': No such file or directory
+153223:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/dropbear-2026.94/ipkg-aarch64_cortex-a53/dropbear/etc/dropbear/dropbear_ecdsa_host_key': No such file or directory
+153224:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/dropbear-2026.94/ipkg-aarch64_cortex-a53/dropbear/etc/dropbear/dropbear_ed25519_host_key': No such file or directory
+153225:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/dropbear-2026.94/ipkg-aarch64_cortex-a53/dropbear/etc/dropbear/dropbear_rsa_host_key': No such file or directory
+160200:curl: (22) The requested URL returned error: 404
+160215:curl: (22) The requested URL returned error: 404
+160230:curl: (22) The requested URL returned error: 404
+161034:cat: write error: Broken pipe
+169258:mv: cannot stat '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/readline-8.3/ipkg-install/usr/lib/libreadline.a': No such file or directory
+169259:make[4]: [Makefile:261: install-static] Error 1 (ignored)
+169263:mv: cannot stat '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/readline-8.3/ipkg-install/usr/lib/libhistory.a': No such file or directory
+169264:make[4]: [Makefile:264: install-static] Error 1 (ignored)
+170230:find: 'build': No such file or directory
+170232:find: 'build': No such file or directory
+170234:find: 'build': No such file or directory
+170245:find: 'build': No such file or directory
+170246:make[6]: [Makefile:2606: clean-retain-profile] Error 1 (ignored)
+175175:groff: fatal error: cannot load 'DESC' description file for device 'html' (try installing the 'groff' package?)
+180068:bash: line 1: echo: write error: Broken pipe
+187017:grep: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/fullconenat-nft-2023-05-17-07d93b62/./Module.symvers: No such file or directory
+187018:sed: can't read /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/fullconenat-nft-2023-05-17-07d93b62/./modules.order: No such file or directory
+192074:bash: line 1: echo: write error: Broken pipe
+203702:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/mtd-utils-2.3.1/ipkg-aarch64_cortex-a53/ubi-utils/etc/config/ubihealthd': No such file or directory
+204832:Applying ./patches/180-drop_FAILED_POLICY.patch using plaintext: 
+206826:nss_qdisc/nss_qdisc_stats.c:85:43: error: implicit declaration of function 'from_timer'; did you mean 'mod_timer'? [-Werror=implicit-function-declaration]
+206830:nss_qdisc/nss_qdisc_stats.c:85:64: error: 'stats_get_timer' undeclared (first use in this function)
+206835:nss_qdisc/nss_qdisc_stats.c:493:13: error: implicit declaration of function 'del_timer'; did you mean 'add_timer'? [-Werror=implicit-function-declaration]
+206843:make[8]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/scripts/Makefile.build:287: nss_qdisc/nss_qdisc_stats.o] Error 1
+206844:make[7]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/scripts/Makefile.build:544: nss_qdisc] Error 2
+206845:make[6]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/Makefile:2051: .] Error 2
+206846:make[5]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/Makefile:248: __sub-make] Error 2
+206848:make[4]: *** [Makefile:248: __sub-make] Error 2
+206850:make[3]: *** [Makefile:601: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/qca-nss-clients-2024-09-11-51be82d4/.built] Error 2
+206854:make[2]: *** [package/Makefile:171: package/qca/qca-nss-clients/compile] Error 1
+207475:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3/ipkg-aarch64_cortex-a53/ppp/etc/ppp/ip-down': No such file or directory
+207476:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3/ipkg-aarch64_cortex-a53/ppp/etc/ppp/ip-up': No such file or directory
+207477:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3/ipkg-aarch64_cortex-a53/ppp/etc/ppp/ipv6-down': No such file or directory
+207478:/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/find: '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3/ipkg-aarch64_cortex-a53/ppp/etc/ppp/ipv6-up': No such file or directory
+210786:make[1]: *** [package/Makefile:165: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.package_compile] Error 2
+210788:make: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/include/toplevel.mk:231: world] Error 2
 
 === make 失败点上下文 ===
-29988-patching file build-aux/ltmain.in
-29989-
-29990-Applying ./patches/140-don-t-quote-SHELL-in-Makefile.am.patch using plaintext: 
-29991-patching file Makefile.am
+29991-patching file build-aux/ltmain.in
 29992-
-29993-Applying ./patches/200-openwrt-branding.patch using plaintext: 
-29994-patching file build-aux/ltmain.in
-29995-patching file build-aux/funclib.sh
-29996-CFLAGS="-O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " CPPFLAGS="-I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " CXXFLAGS="-O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " LDFLAGS="-L/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib " make -j1 -C /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4/. am__CONFIG_DISTCLEAN_FILES= CONFIG_STATUS_DEPENDENCIES= uninstall
-29997-make[4]: Entering directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4'
-29998-There seems to be no Makefile in this directory.
-29999-You must run ./configure before running 'make'.
-30000:make[4]: *** [GNUmakefile:108: abort-due-to-no-makefile] Error 1
-30001-make[4]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4'
-30002-make[3]: [Makefile:72: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4/.prepared204c61f1998067a66d3ef55e234e7bdf_6664517399ebbbc92a37c5bb081b5c53] Error 2 (ignored)
-30003-CFLAGS="-O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " CPPFLAGS="-I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " CXXFLAGS="-O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " LDFLAGS="-L/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib " make -j1 -C /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4/. am__CONFIG_DISTCLEAN_FILES= CONFIG_STATUS_DEPENDENCIES= maintainer-clean # Clean bootstrap files from the release
-30004-make[4]: Entering directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4'
-30005-There seems to be no Makefile in this directory.
-30006-You must run ./configure before running 'make'.
-30007:make[4]: *** [GNUmakefile:108: abort-due-to-no-makefile] Error 1
-30008-make[4]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4'
-30009-autoreconf: export WARNINGS=
-30010-make[3]: [Makefile:73: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4/.prepared204c61f1998067a66d3ef55e234e7bdf_6664517399ebbbc92a37c5bb081b5c53] Error 2 (ignored)
-30011-(cd /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/share/aclocal/ && rm -f libtool.m4 ltdl.m4 lt~obsolete.m4 ltoptions.m4 ltsugar.m4 ltversion.m4)
-30012-( cd /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4; AUTOM4TE=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/autom4te AUTOCONF=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/autoconf AUTOMAKE=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/automake ACLOCAL=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/aclocal AUTOHEADER=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/autoheader LIBTOOLIZE=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/libtoolize LIBTOOL=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/libtool M4=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/m4 AUTOPOINT=true GTKDOCIZE=true ./bootstrap --copy --force --skip-git --skip-po --gnulib-srcdir=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/share/gnulib )
-30013-autoreconf: Entering directory '.'
-30014-autoreconf: configure.ac: not using Gettext
+29993-Applying ./patches/140-don-t-quote-SHELL-in-Makefile.am.patch using plaintext: 
+29994-patching file Makefile.am
+29995-
+29996-Applying ./patches/200-openwrt-branding.patch using plaintext: 
+29997-patching file build-aux/ltmain.in
+29998-patching file build-aux/funclib.sh
+29999-CFLAGS="-O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " CPPFLAGS="-I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " CXXFLAGS="-O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " LDFLAGS="-L/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib " make -j1 -C /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4/. am__CONFIG_DISTCLEAN_FILES= CONFIG_STATUS_DEPENDENCIES= uninstall
+30000-make[4]: Entering directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4'
+30001-There seems to be no Makefile in this directory.
+30002-You must run ./configure before running 'make'.
+30003:make[4]: *** [GNUmakefile:108: abort-due-to-no-makefile] Error 1
+30004-make[4]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4'
+30005-make[3]: [Makefile:72: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4/.preparedb0545adf9875692c8eda04a055c26f52_6664517399ebbbc92a37c5bb081b5c53] Error 2 (ignored)
+30006-CFLAGS="-O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " CPPFLAGS="-I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " CXXFLAGS="-O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " LDFLAGS="-L/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib " make -j1 -C /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4/. am__CONFIG_DISTCLEAN_FILES= CONFIG_STATUS_DEPENDENCIES= maintainer-clean # Clean bootstrap files from the release
+30007-make[4]: Entering directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4'
+30008-There seems to be no Makefile in this directory.
+30009-You must run ./configure before running 'make'.
+30010:make[4]: *** [GNUmakefile:108: abort-due-to-no-makefile] Error 1
+30011-make[4]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4'
+30012-make[3]: [Makefile:73: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4/.preparedb0545adf9875692c8eda04a055c26f52_6664517399ebbbc92a37c5bb081b5c53] Error 2 (ignored)
+30013-(cd /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/share/aclocal/ && rm -f libtool.m4 ltdl.m4 lt~obsolete.m4 ltoptions.m4 ltsugar.m4 ltversion.m4)
+30014-( cd /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/libtool-2.5.4; AUTOM4TE=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/autom4te AUTOCONF=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/autoconf AUTOMAKE=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/automake ACLOCAL=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/aclocal AUTOHEADER=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/autoheader LIBTOOLIZE=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/libtoolize LIBTOOL=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/libtool M4=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/m4 AUTOPOINT=true GTKDOCIZE=true ./bootstrap --copy --force --skip-git --skip-po --gnulib-srcdir=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/share/gnulib )
 30015-bootstrap: warning: No 'git' found; imported gnulib modules may be outdated.
 30016-bootstrap: running: git submodule init -- gl-mod/bootstrap
 30017-error: pathspec 'gl-mod/bootstrap' did not match any file(s) known to git
@@ -165,114 +164,120 @@ run=7 source=coolsnowwolf/lede@d66300c9 2026-12-09
 30030-  gitlog-to-changelog
 30031-  gnu-web-doc-update
 30032-    gnumakefile
+30033-  gnupload
+30034-  maintainer-makefile
+30035-    package-version
 --
-46494-cat: ../backends/libebl_backends.manifest: No such file or directory
-46495-cat: ../libcpu/libcpu.manifest: No such file or directory
-46496-cat: ../lib/libeu.manifest: No such file or directory
-46497-cat: ../libelf/libelf.manifest: No such file or directory
-46498-OpenWrt-libtool: compile:  ccache /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -include config.h -I./include -DLOCALEDIR=\"/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/share/locale\" -D_PATH_RUNSTATEDIR=\"/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/var/run\" -D_PATH_LOCALSTATEDIR=\"/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/var\" -D_PATH_SYSCONFSTATICDIR=\"/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib\" -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wdiscarded-qualifiers -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-parameter-type -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point -I./libuuid/src -Ilibuuid/src -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -MT libuuid/src/la-uuid_time.lo -MD -MP -MF libuuid/src/.deps/la-uuid_time.Tpo -c libuuid/src/uuid_time.c  -fPIC -DPIC -o libuuid/src/la-uuid_time.o
-46499- ( cd '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include' && rm -f dwarf.h )
-46500- ( cd '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib' && rm -f libdw.a )
-46501-rm -f /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib/libdw-0.196.so
-46502-rm -f /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib/libdw.so.1
-46503-rm -f /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib/libdw.so
-46504-rmdir --ignore-fail-on-non-empty /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include/elfutils
-46505-rmdir: failed to remove '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include/elfutils': No such file or directory
-46506:make[5]: *** [Makefile:3603: uninstall] Error 1
-46507:make[4]: *** [Makefile:2300: uninstall-recursive] Error 1
-46508-make[4]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/elfutils-0.196'
-46509-make[3]: [Makefile:140: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/elfutils-0.196/.configured] Error 2 (ignored)
-46510-CFLAGS="-O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -Wno-error -fPIC -std=gnu17" CPPFLAGS="-I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  "'-I$(top_srcdir)/lib'"" CXXFLAGS="-O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " LDFLAGS="-L/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib " make --jobserver-auth=3,4  -C /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/elfutils-0.196/. SUBDIRS="config lib libelf libcpu backends libebl libdwelf libdwfl libdwfl_stacktrace libdw src" am__CONFIG_DISTCLEAN_FILES= DEFAULT_INCLUDES='$(if $(findstring src,$(subdir)),,-I.) -I$(top_builddir) -I$(top_srcdir)/libgnu' AM_LDFLAGS='$(STACK_USAGE_NO_ERROR)' LIBS+='$(if $(findstring src,$(subdir)), $(libgnu))' LIBS+='$(wildcard $(libgnu_exitfail))' LIBS+='$(wildcard $(libgnu_fallocate-posix))' LIBS+='$(wildcard $(libgnu_mbszero))' LIBS+='$(wildcard $(libgnu_obstack))' LIBS+='$(wildcard $(libgnu_obstack-printf))' LIBS+='$(wildcard $(libgnu_printf-args))' LIBS+='$(wildcard $(libgnu_printf-frexp))' LIBS+='$(wildcard $(libgnu_printf-frexpl))' LIBS+='$(wildcard $(libgnu_printf-parse))' LIBS+='$(wildcard $(libgnu_tsearch))' LIBS+='$(wildcard $(libgnu_vasnprintf))' LIBS+='$(wildcard $(libgnu_xsize))' REPLACE_FCNTL=0 REPLACE_FREE=0 REPLACE_FSTAT=0 REPLACE_OPEN=0 REPLACE_OBSTACK=0 REPLACE_OBSTACK_PRINTF=0 bin_PROGRAMS='elflint findtextrel elfcmp unstrip stack elfcompress elfclassify srcfiles' EXEEXT= maintainer-clean # Clean bootstrap files from the release
-46511-make[4]: Entering directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/elfutils-0.196'
-46512-Making maintainer-clean in config
-46513-rm -rf .libs _libs
-46514-rm -f *.lo
-46515-mv -f libuuid/src/.deps/la-unparse.Tpo libuuid/src/.deps/la-unparse.Plo
-46516-rm -f  libelf.pc libdw.pc libdebuginfod.pc profile.sh profile.csh profile.fish
-46517-test . = "." || rm -f  
-46518-This command is intended for maintainers to use
-46519-it deletes files that may require special tools to rebuild.
-46520-depbase=`echo sub1.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-46521-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile ccache /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/gcc -DHAVE_STDIO_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DLT_OBJDIR=\".libs/\" -DHAVE_LITTLE_ENDIAN=1 -DHAVE_CLOCK_GETTIME=1 -DHAVE_LOCALE_H=1 -DHAVE_WCHAR_H=1 -DHAVE_STDARG=1 -DHAVE_STRUCT_LCONV_DECIMAL_POINT=1 -DHAVE_STRUCT_LCONV_THOUSANDS_SEP=1 -DHAVE_ALLOCA_H=1 -DHAVE_ALLOCA=1 -DHAVE_UINTPTR_T=1 -DHAVE_VA_COPY=1 -DHAVE_SETLOCALE=1 -DHAVE_GETTIMEOFDAY=1 -DHAVE_SIGNAL=1 -DHAVE_SIGACTION=1 -DHAVE_LONG_LONG=1 -DHAVE_INTMAX_T=1 -DMPFR_HAVE_INTMAX_MAX=1 -DMPFR_HAVE_NORETURN=1 -DMPFR_HAVE_BUILTIN_UNREACHABLE=1 -DMPFR_HAVE_CONSTRUCTOR_ATTR=1 -DMPFR_HAVE_FESETROUND=1 -DHAVE_SUBNORM_DBL=1 -DHAVE_SUBNORM_FLT=1 -DHAVE_SIGNEDZ=1 -DHAVE_ROUND=1 -DHAVE_TRUNC=1 -DHAVE_FLOOR=1 -DHAVE_CEIL=1 -DHAVE_NEARBYINT=1 -DHAVE_DOUBLE_IEEE_LITTLE_ENDIAN=1 -DHAVE_LDOUBLE_IEEE_EXT_LITTLE=1 -DMPFR_USE_THREAD_SAFE=1 -DMPFR_USE_C11_THREAD_SAFE=1 -DMPFR_WANT_DECIMAL_FLOATS=1 -DDECIMAL_BID_FORMAT=1 -DHAVE_DECIMAL128_IEEE_LITTLE_ENDIAN=1 -DMPFR_WANT_FLOAT128=1 -DMPFR_USE_STATIC_ASSERT=1 -DHAVE_ATTRIBUTE_MODE=1 -DMPFR_LONG_WITHIN_LIMB=1 -DMPFR_INTMAX_WITHIN_LIMB=1 -DPRINTF_L=1 -DPRINTF_T=1 -DPRINTF_GROUPFLAG=1 -DHAVE___GMPN_SBPI1_DIVAPPR_Q=1 -DHAVE_GETRUSAGE=1 -I.   -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -MT sub1.lo -MD -MP -MF $depbase.Tpo -c -o sub1.lo sub1.c &&\
-46522-mv -f $depbase.Tpo $depbase.Plo
-46523-touch Makefile
-46524-Making maintainer-clean in lib
-46525-rm -f  libeu.manifest
-46526-/usr/bin/env bash ./libtool  --tag=CC   --mode=compile ccache /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I.  -include config.h -I./include -DLOCALEDIR=\"/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/share/locale\" -D_PATH_RUNSTATEDIR=\"/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/var/run\" -D_PATH_LOCALSTATEDIR=\"/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/var\" -D_PATH_SYSCONFSTATICDIR=\"/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib\"    -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -fsigned-char -fno-common -Wall -Wextra -Waddress-of-packed-member -Wdiscarded-qualifiers -Wformat-security -Wimplicit-function-declaration -Wmissing-declarations -Wmissing-parameter-type -Wmissing-prototypes -Wnested-externs -Wno-missing-field-initializers -Wold-style-definition -Wpointer-arith -Wredundant-decls -Wsign-compare -Wstrict-prototypes -Wtype-limits -Wuninitialized -Wunused-but-set-parameter -Wunused-but-set-variable -Wunused-parameter -Wunused-result -Wunused-variable -Wvla -Walloca -Werror=sequence-point  -I./libuuid/src -Ilibuuid/src -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -MT libuuid/src/la-predefined.lo -MD -MP -MF libuuid/src/.deps/la-predefined.Tpo -c -o libuuid/src/la-predefined.lo `test -f 'libuuid/src/predefined.c' || echo './'`libuuid/src/predefined.c
-46527-rm -rf .libs _libs
-46528-mv -f libuuid/src/.deps/la-uuid_time.Tpo libuuid/src/.deps/la-uuid_time.Plo
-46529-rm -rf coverage
-46530-rm -f  libeu.a
-46531-rm -f elfutils.lcov *.gcno *.gcda
-46532-depbase=`echo sub_ui.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+45076-cat: ../libebl/libebl.manifest: No such file or directory
+45077-cat: ../backends/libebl_backends.manifest: No such file or directory
+45078-cat: ../libcpu/libcpu.manifest: No such file or directory
+45079-cat: ../lib/libeu.manifest: No such file or directory
+45080-cat: ../libelf/libelf.manifest: No such file or directory
+45081- ( cd '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include' && rm -f dwarf.h )
+45082- ( cd '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib' && rm -f libdw.a )
+45083-rm -f /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib/libdw-0.196.so
+45084-rm -f /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib/libdw.so.1
+45085-rm -f /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib/libdw.so
+45086-rmdir --ignore-fail-on-non-empty /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include/elfutils
+45087-rmdir: failed to remove '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include/elfutils': No such file or directory
+45088:make[5]: *** [Makefile:3603: uninstall] Error 1
+45089-depbase=`echo isnum.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
+45090-/usr/bin/env bash ../libtool  --tag=CC   --mode=compile ccache /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/gcc -DHAVE_STDIO_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DLT_OBJDIR=\".libs/\" -DHAVE_LITTLE_ENDIAN=1 -DHAVE_CLOCK_GETTIME=1 -DHAVE_LOCALE_H=1 -DHAVE_WCHAR_H=1 -DHAVE_STDARG=1 -DHAVE_STRUCT_LCONV_DECIMAL_POINT=1 -DHAVE_STRUCT_LCONV_THOUSANDS_SEP=1 -DHAVE_ALLOCA_H=1 -DHAVE_ALLOCA=1 -DHAVE_UINTPTR_T=1 -DHAVE_VA_COPY=1 -DHAVE_SETLOCALE=1 -DHAVE_GETTIMEOFDAY=1 -DHAVE_SIGNAL=1 -DHAVE_SIGACTION=1 -DHAVE_LONG_LONG=1 -DHAVE_INTMAX_T=1 -DMPFR_HAVE_INTMAX_MAX=1 -DMPFR_HAVE_NORETURN=1 -DMPFR_HAVE_BUILTIN_UNREACHABLE=1 -DMPFR_HAVE_CONSTRUCTOR_ATTR=1 -DMPFR_HAVE_FESETROUND=1 -DHAVE_SUBNORM_DBL=1 -DHAVE_SUBNORM_FLT=1 -DHAVE_SIGNEDZ=1 -DHAVE_ROUND=1 -DHAVE_TRUNC=1 -DHAVE_FLOOR=1 -DHAVE_CEIL=1 -DHAVE_NEARBYINT=1 -DHAVE_DOUBLE_IEEE_LITTLE_ENDIAN=1 -DHAVE_LDOUBLE_IEEE_EXT_LITTLE=1 -DMPFR_USE_THREAD_SAFE=1 -DMPFR_USE_C11_THREAD_SAFE=1 -DMPFR_WANT_DECIMAL_FLOATS=1 -DDECIMAL_BID_FORMAT=1 -DHAVE_DECIMAL128_IEEE_LITTLE_ENDIAN=1 -DMPFR_WANT_FLOAT128=1 -DMPFR_USE_STATIC_ASSERT=1 -DHAVE_ATTRIBUTE_MODE=1 -DMPFR_LONG_WITHIN_LIMB=1 -DMPFR_INTMAX_WITHIN_LIMB=1 -DPRINTF_L=1 -DPRINTF_T=1 -DPRINTF_GROUPFLAG=1 -DHAVE___GMPN_SBPI1_DIVAPPR_Q=1 -DHAVE_GETRUSAGE=1 -I.   -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -MT isnum.lo -MD -MP -MF $depbase.Tpo -c -o isnum.lo isnum.c &&\
+45091-mv -f $depbase.Tpo $depbase.Plo
+45092:make[4]: *** [Makefile:2300: uninstall-recursive] Error 1
+45093-make[4]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/elfutils-0.196'
+45094-make[3]: [Makefile:140: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/elfutils-0.196/.configured] Error 2 (ignored)
+45095-CFLAGS="-O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -Wno-error -fPIC -std=gnu17" CPPFLAGS="-I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  "'-I$(top_srcdir)/lib'"" CXXFLAGS="-O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include " LDFLAGS="-L/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/lib " make --jobserver-auth=3,4  -C /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/elfutils-0.196/. SUBDIRS="config lib libelf libcpu backends libebl libdwelf libdwfl libdwfl_stacktrace libdw src" am__CONFIG_DISTCLEAN_FILES= DEFAULT_INCLUDES='$(if $(findstring src,$(subdir)),,-I.) -I$(top_builddir) -I$(top_srcdir)/libgnu' AM_LDFLAGS='$(STACK_USAGE_NO_ERROR)' LIBS+='$(if $(findstring src,$(subdir)), $(libgnu))' LIBS+='$(wildcard $(libgnu_exitfail))' LIBS+='$(wildcard $(libgnu_fallocate-posix))' LIBS+='$(wildcard $(libgnu_mbszero))' LIBS+='$(wildcard $(libgnu_obstack))' LIBS+='$(wildcard $(libgnu_obstack-printf))' LIBS+='$(wildcard $(libgnu_printf-args))' LIBS+='$(wildcard $(libgnu_printf-frexp))' LIBS+='$(wildcard $(libgnu_printf-frexpl))' LIBS+='$(wildcard $(libgnu_printf-parse))' LIBS+='$(wildcard $(libgnu_tsearch))' LIBS+='$(wildcard $(libgnu_vasnprintf))' LIBS+='$(wildcard $(libgnu_xsize))' REPLACE_FCNTL=0 REPLACE_FREE=0 REPLACE_FSTAT=0 REPLACE_OPEN=0 REPLACE_OBSTACK=0 REPLACE_OBSTACK_PRINTF=0 bin_PROGRAMS='elflint findtextrel elfcmp unstrip stack elfcompress elfclassify srcfiles' EXEEXT= maintainer-clean # Clean bootstrap files from the release
+45096-make[4]: Entering directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/host/elfutils-0.196'
+45097-Making maintainer-clean in config
+45098-rm -rf .libs _libs
+45099-rm -f *.lo
+45100-rm -f  libelf.pc libdw.pc libdebuginfod.pc profile.sh profile.csh profile.fish
+45101-test . = "." || rm -f  
+45102-mv -f .deps/libgnulib_a-mbsstr.Tpo .deps/libgnulib_a-mbsstr.Po
+45103-This command is intended for maintainers to use
+45104-ccache /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/gcc -DHAVE_CONFIG_H -I. -I../..   -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include   -Wno-cast-qual -Wno-conversion -Wno-float-equal -Wno-sign-compare -Wno-undef -Wno-unused-function -Wno-unused-parameter -Wno-float-conversion -Wimplicit-fallthrough -Wno-pedantic -Wno-sign-conversion -Wno-type-limits -Wno-unsuffixed-float-constants -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include  -MT libgnulib_a-mbswidth.o -MD -MP -MF .deps/libgnulib_a-mbswidth.Tpo -c -o libgnulib_a-mbswidth.o `test -f 'mbswidth.c' || echo './'`mbswidth.c
+45105-it deletes files that may require special tools to rebuild.
+45106-touch Makefile
+45107-Making maintainer-clean in lib
+45108-rm -f  libeu.manifest
+45109-rm -rf .libs _libs
+45110-rm -rf coverage
+45111-rm -f elfutils.lcov *.gcno *.gcda
+45112-rm -f  libeu.a
+45113-OpenWrt-libtool: compile:  ccache /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/bin/gcc -DHAVE_STDIO_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DLT_OBJDIR=\".libs/\" -DHAVE_LITTLE_ENDIAN=1 -DHAVE_CLOCK_GETTIME=1 -DHAVE_LOCALE_H=1 -DHAVE_WCHAR_H=1 -DHAVE_STDARG=1 -DHAVE_STRUCT_LCONV_DECIMAL_POINT=1 -DHAVE_STRUCT_LCONV_THOUSANDS_SEP=1 -DHAVE_ALLOCA_H=1 -DHAVE_ALLOCA=1 -DHAVE_UINTPTR_T=1 -DHAVE_VA_COPY=1 -DHAVE_SETLOCALE=1 -DHAVE_GETTIMEOFDAY=1 -DHAVE_SIGNAL=1 -DHAVE_SIGACTION=1 -DHAVE_LONG_LONG=1 -DHAVE_INTMAX_T=1 -DMPFR_HAVE_INTMAX_MAX=1 -DMPFR_HAVE_NORETURN=1 -DMPFR_HAVE_BUILTIN_UNREACHABLE=1 -DMPFR_HAVE_CONSTRUCTOR_ATTR=1 -DMPFR_HAVE_FESETROUND=1 -DHAVE_SUBNORM_DBL=1 -DHAVE_SUBNORM_FLT=1 -DHAVE_SIGNEDZ=1 -DHAVE_ROUND=1 -DHAVE_TRUNC=1 -DHAVE_FLOOR=1 -DHAVE_CEIL=1 -DHAVE_NEARBYINT=1 -DHAVE_DOUBLE_IEEE_LITTLE_ENDIAN=1 -DHAVE_LDOUBLE_IEEE_EXT_LITTLE=1 -DMPFR_USE_THREAD_SAFE=1 -DMPFR_USE_C11_THREAD_SAFE=1 -DMPFR_WANT_DECIMAL_FLOATS=1 -DDECIMAL_BID_FORMAT=1 -DHAVE_DECIMAL128_IEEE_LITTLE_ENDIAN=1 -DMPFR_WANT_FLOAT128=1 -DMPFR_USE_STATIC_ASSERT=1 -DHAVE_ATTRIBUTE_MODE=1 -DMPFR_LONG_WITHIN_LIMB=1 -DMPFR_INTMAX_WITHIN_LIMB=1 -DPRINTF_L=1 -DPRINTF_T=1 -DPRINTF_GROUPFLAG=1 -DHAVE___GMPN_SBPI1_DIVAPPR_Q=1 -DHAVE_GETRUSAGE=1 -I. -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -O2 -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/host/include -MT isnum.lo -MD -MP -MF .deps/isnum.Tpo -c isnum.c -o isnum.o
+45114-rm -f *.o
+45115-rm -f *.lo
+45116-rm -f *.tab.c
+45117-rm -f  
 --
-206172-nss_qdisc/nss_qdisc_stats.c:85:64: error: 'stats_get_timer' undeclared (first use in this function)
-206173-   85 |         struct nss_qdisc_stats_wq *nqsw = from_timer(nqsw, tm, stats_get_timer);
-206174-      |                                                                ^~~~~~~~~~~~~~~
-206175-nss_qdisc/nss_qdisc_stats.c:85:64: note: each undeclared identifier is reported only once for each function it appears in
-206176-nss_qdisc/nss_qdisc_stats.c: In function 'nss_qdisc_stats_sync_many_exit':
-206177-nss_qdisc/nss_qdisc_stats.c:493:13: error: implicit declaration of function 'del_timer'; did you mean 'add_timer'? [-Werror=implicit-function-declaration]
-206178-  493 |         if (del_timer(&nqsw->stats_get_timer) > 0) {
-206179-      |             ^~~~~~~~~
-206180-      |             add_timer
-206181-OpenWrt-libtool: compile:  ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I./include -DDEFAULT_INCLUDE_PATH=\"/etc\" -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include -DHAVE_MINIGMP -DHAVE_JSON -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify -Wall -Waggregate-return -Wbad-function-cast -Wcast-align -Wdeclaration-after-statement -Wformat-nonliteral -Wformat-security -Winit-self -Wmissing-declarations -Wmissing-format-attribute -Wmissing-prototypes -Wsign-compare -Wstrict-prototypes -Wundef -Wunused -Wwrite-strings -fvisibility=hidden -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/nftables-json/nftables-1.1.6=nftables-1.1.6 -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -MT src/segtree.lo -MD -MP -MF src/.deps/segtree.Tpo -c src/segtree.c  -fPIC -DPIC -o src/.libs/segtree.o
-206182-cc1: all warnings being treated as errors
-206183-ccache aarch64-openwrt-linux-musl-gcc  -I. -Iinclude -Iproviders/common/include -Iproviders/implementations/include  -DBSAES_ASM -DECP_NISTZ256_ASM -DKECCAK1600_ASM -DMD5_ASM -DOPENSSL_BN_ASM_MONT -DOPENSSL_CPUID_OBJ -DPOLY1305_ASM -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DVPAES_ASM -fPIC -pthread -Wa,--noexecstack -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9=openssl-3.5.9 -ffunction-sections -fdata-sections -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -O3 -DPIC -fPIC -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/usr/lib/engines-3\"" -DMODULESDIR="\"/usr/lib/ossl-modules\"" -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify -MMD -MF crypto/cmp/libcrypto-lib-cmp_client.d.tmp -c -o crypto/cmp/libcrypto-lib-cmp_client.o crypto/cmp/cmp_client.c
-206184:make[8]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/scripts/Makefile.build:287: nss_qdisc/nss_qdisc_stats.o] Error 1
-206185:make[7]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/scripts/Makefile.build:544: nss_qdisc] Error 2
-206186:make[6]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/Makefile:2051: .] Error 2
-206187:make[5]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/Makefile:248: __sub-make] Error 2
-206188-make[5]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/qca-nss-clients-2024-09-11-51be82d4'
-206189:make[4]: *** [Makefile:248: __sub-make] Error 2
-206190-make[4]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67'
-206191:make[3]: *** [Makefile:601: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/qca-nss-clients-2024-09-11-51be82d4/.built] Error 2
-206192-make[3]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/package/qca/qca-nss-clients'
-206193-time: package/qca/qca-nss-clients/compile#10.76#1.43#12.41
-206194-    ERROR: package/qca/qca-nss-clients failed to build.
-206195:make[2]: *** [package/Makefile:171: package/qca/qca-nss-clients/compile] Error 1
-206196-ccache aarch64-openwrt-linux-musl-gcc  -I. -Iinclude -Iproviders/common/include -Iproviders/implementations/include  -DBSAES_ASM -DECP_NISTZ256_ASM -DKECCAK1600_ASM -DMD5_ASM -DOPENSSL_BN_ASM_MONT -DOPENSSL_CPUID_OBJ -DPOLY1305_ASM -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DVPAES_ASM -fPIC -pthread -Wa,--noexecstack -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9=openssl-3.5.9 -ffunction-sections -fdata-sections -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -O3 -DPIC -fPIC -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/usr/lib/engines-3\"" -DMODULESDIR="\"/usr/lib/ossl-modules\"" -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify -MMD -MF crypto/cmp/libcrypto-lib-cmp_ctx.d.tmp -c -o crypto/cmp/libcrypto-lib-cmp_ctx.o crypto/cmp/cmp_ctx.c
-206197:make[2]: *** Waiting for unfinished jobs....
-206198-depbase=`echo src/socket.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-206199-/bin/bash ./libtool  --tag=CC   --mode=compile ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I.  "-I./include" "-DDEFAULT_INCLUDE_PATH=\"/etc\"" -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include    -DHAVE_MINIGMP -DHAVE_JSON  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify  -Wall -Waggregate-return -Wbad-function-cast -Wcast-align -Wdeclaration-after-statement -Wformat-nonliteral -Wformat-security -Winit-self -Wmissing-declarations -Wmissing-format-attribute -Wmissing-prototypes -Wsign-compare -Wstrict-prototypes -Wundef -Wunused -Wwrite-strings -fvisibility=hidden  -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/nftables-json/nftables-1.1.6=nftables-1.1.6 -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro  -MT src/socket.lo -MD -MP -MF $depbase.Tpo -c -o src/socket.lo src/socket.c &&\
-206200-mv -f $depbase.Tpo $depbase.Plo
-206201-OpenWrt-libtool: compile:  ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I./include -DDEFAULT_INCLUDE_PATH=\"/etc\" -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include -DHAVE_MINIGMP -DHAVE_JSON -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify -Wall -Waggregate-return -Wbad-function-cast -Wcast-align -Wdeclaration-after-statement -Wformat-nonliteral -Wformat-security -Winit-self -Wmissing-declarations -Wmissing-format-attribute -Wmissing-prototypes -Wsign-compare -Wstrict-prototypes -Wundef -Wunused -Wwrite-strings -fvisibility=hidden -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/nftables-json/nftables-1.1.6=nftables-1.1.6 -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -MT src/socket.lo -MD -MP -MF src/.deps/socket.Tpo -c src/socket.c  -fPIC -DPIC -o src/.libs/socket.o
-206202-In file included from ./include/utils.h:6,
-206203-                 from ./include/nftables.h:6,
-206204-                 from src/socket.c:13:
-206205-../../../../staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify/stdio.h: In function 'snprintf':
-206206-../../../../staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify/stdio.h:101:9: warning: format not a string literal, argument types not checked [-Wformat-nonliteral]
-206207-  101 |         return __orig_snprintf(__s, __n, __f, __builtin_va_arg_pack());
-206208-      |         ^~~~~~
-206209-../../../../staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify/stdio.h: In function 'sprintf':
-206210-../../../../staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify/stdio.h:110:17: warning: format not a string literal, argument types not checked [-Wformat-nonliteral]
-206211-  110 |                 __r = __orig_snprintf(__s, __b, __f, __builtin_va_arg_pack());
-206212-      |                 ^~~
-206213-../../../../staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify/stdio.h:114:17: warning: format not a string literal, argument types not checked [-Wformat-nonliteral]
-206214-  114 |                 __r = __orig_sprintf(__s, __f, __builtin_va_arg_pack());
-206215-      |                 ^~~
-206216-depbase=`echo src/statement.lo | sed 's|[^/]*$|.deps/&|;s|\.lo$||'`;\
-206217-/bin/bash ./libtool  --tag=CC   --mode=compile ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I.  "-I./include" "-DDEFAULT_INCLUDE_PATH=\"/etc\"" -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include    -DHAVE_MINIGMP -DHAVE_JSON  -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify  -Wall -Waggregate-return -Wbad-function-cast -Wcast-align -Wdeclaration-after-statement -Wformat-nonliteral -Wformat-security -Winit-self -Wmissing-declarations -Wmissing-format-attribute -Wmissing-prototypes -Wsign-compare -Wstrict-prototypes -Wundef -Wunused -Wwrite-strings -fvisibility=hidden  -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/nftables-json/nftables-1.1.6=nftables-1.1.6 -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro  -MT src/statement.lo -MD -MP -MF $depbase.Tpo -c -o src/statement.lo src/statement.c &&\
-206218-mv -f $depbase.Tpo $depbase.Plo
-206219-OpenWrt-libtool: compile:  ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I./include -DDEFAULT_INCLUDE_PATH=\"/etc\" -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/usr/include -DHAVE_MINIGMP -DHAVE_JSON -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify -Wall -Waggregate-return -Wbad-function-cast -Wcast-align -Wdeclaration-after-statement -Wformat-nonliteral -Wformat-security -Winit-self -Wmissing-declarations -Wmissing-format-attribute -Wmissing-prototypes -Wsign-compare -Wstrict-prototypes -Wundef -Wunused -Wwrite-strings -fvisibility=hidden -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/nftables-json/nftables-1.1.6=nftables-1.1.6 -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -MT src/statement.lo -MD -MP -MF src/.deps/statement.Tpo -c src/statement.c  -fPIC -DPIC -o src/.libs/statement.o
-206220-In file included from src/statement.c:14:
-206221-../../../../staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify/stdio.h: In function 'snprintf':
-206222-../../../../staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify/stdio.h:101:9: warning: format not a string literal, argument types not checked [-Wformat-nonliteral]
+206831-   85 |         struct nss_qdisc_stats_wq *nqsw = from_timer(nqsw, tm, stats_get_timer);
+206832-      |                                                                ^~~~~~~~~~~~~~~
+206833-nss_qdisc/nss_qdisc_stats.c:85:64: note: each undeclared identifier is reported only once for each function it appears in
+206834-nss_qdisc/nss_qdisc_stats.c: In function 'nss_qdisc_stats_sync_many_exit':
+206835-nss_qdisc/nss_qdisc_stats.c:493:13: error: implicit declaration of function 'del_timer'; did you mean 'add_timer'? [-Werror=implicit-function-declaration]
+206836-  493 |         if (del_timer(&nqsw->stats_get_timer) > 0) {
+206837-      |             ^~~~~~~~~
+206838-      |             add_timer
+206839-ccache aarch64-openwrt-linux-musl-gcc  -I. -Iinclude -Iproviders/common/include -Iproviders/implementations/include  -DBSAES_ASM -DECP_NISTZ256_ASM -DKECCAK1600_ASM -DMD5_ASM -DOPENSSL_BN_ASM_MONT -DOPENSSL_CPUID_OBJ -DPOLY1305_ASM -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DVPAES_ASM -fPIC -pthread -Wa,--noexecstack -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9=openssl-3.5.9 -ffunction-sections -fdata-sections -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -O3 -DPIC -fPIC -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/usr/lib/engines-3\"" -DMODULESDIR="\"/usr/lib/ossl-modules\"" -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify -MMD -MF crypto/dh/libcrypto-lib-dh_kdf.d.tmp -c -o crypto/dh/libcrypto-lib-dh_kdf.o crypto/dh/dh_kdf.c
+206840-cc1: all warnings being treated as errors
+206841-mv -f .deps/pppd-auth.Tpo .deps/pppd-auth.Po
+206842-ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I../pppd/plugins/pppoe  -DSYSCONFDIR=\"/etc\" -DPPPD_RUNTIME_DIR='"/var/run/pppd"' -DPPPD_LOGFILE_DIR='"/var/log/ppp"' -DSYSTEM_CA_PATH='"/etc/ssl/certs"'   -DPPPD_PLUGIN_DIR='"/usr/lib/pppd/2.5.3"'     -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify   -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3=ppp-2.5.3 -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -DPIC -fPIC -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro  -MT pppd-ccp.o -MD -MP -MF .deps/pppd-ccp.Tpo -c -o pppd-ccp.o `test -f 'ccp.c' || echo './'`ccp.c
+206843:make[8]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/scripts/Makefile.build:287: nss_qdisc/nss_qdisc_stats.o] Error 1
+206844:make[7]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/scripts/Makefile.build:544: nss_qdisc] Error 2
+206845:make[6]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/Makefile:2051: .] Error 2
+206846:make[5]: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67/Makefile:248: __sub-make] Error 2
+206847-make[5]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/qca-nss-clients-2024-09-11-51be82d4'
+206848:make[4]: *** [Makefile:248: __sub-make] Error 2
+206849-make[4]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/linux-6.18.67'
+206850:make[3]: *** [Makefile:601: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/qca-nss-clients-2024-09-11-51be82d4/.built] Error 2
+206851-make[3]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/package/qca/qca-nss-clients'
+206852-time: package/qca/qca-nss-clients/compile#13.59#2.51#17.48
+206853-    ERROR: package/qca/qca-nss-clients failed to build.
+206854:make[2]: *** [package/Makefile:171: package/qca/qca-nss-clients/compile] Error 1
+206855-ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I../pppd/plugins/pppoe  -DSYSCONFDIR=\"/etc\" -DPPPD_RUNTIME_DIR='"/var/run/pppd"' -DPPPD_LOGFILE_DIR='"/var/log/ppp"' -DSYSTEM_CA_PATH='"/etc/ssl/certs"'   -DPPPD_PLUGIN_DIR='"/usr/lib/pppd/2.5.3"'     -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify   -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3=ppp-2.5.3 -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -DPIC -fPIC -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro  -MT pppd-chap-md5.o -MD -MP -MF .deps/pppd-chap-md5.Tpo -c -o pppd-chap-md5.o `test -f 'chap-md5.c' || echo './'`chap-md5.c
+206856:make[2]: *** Waiting for unfinished jobs....
+206857-mv -f .deps/pppd-chap-md5.Tpo .deps/pppd-chap-md5.Po
+206858-ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I../pppd/plugins/pppoe  -DSYSCONFDIR=\"/etc\" -DPPPD_RUNTIME_DIR='"/var/run/pppd"' -DPPPD_LOGFILE_DIR='"/var/log/ppp"' -DSYSTEM_CA_PATH='"/etc/ssl/certs"'   -DPPPD_PLUGIN_DIR='"/usr/lib/pppd/2.5.3"'     -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify   -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3=ppp-2.5.3 -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -DPIC -fPIC -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro  -MT pppd-chap.o -MD -MP -MF .deps/pppd-chap.Tpo -c -o pppd-chap.o `test -f 'chap.c' || echo './'`chap.c
+206859-mv -f .deps/pppd-ccp.Tpo .deps/pppd-ccp.Po
+206860-ccache aarch64-openwrt-linux-musl-gcc  -I. -Iinclude -Iproviders/common/include -Iproviders/implementations/include  -DBSAES_ASM -DECP_NISTZ256_ASM -DKECCAK1600_ASM -DMD5_ASM -DOPENSSL_BN_ASM_MONT -DOPENSSL_CPUID_OBJ -DPOLY1305_ASM -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DVPAES_ASM -fPIC -pthread -Wa,--noexecstack -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9=openssl-3.5.9 -ffunction-sections -fdata-sections -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -O3 -DPIC -fPIC -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/usr/lib/engines-3\"" -DMODULESDIR="\"/usr/lib/ossl-modules\"" -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify -MMD -MF crypto/dh/libcrypto-lib-dh_key.d.tmp -c -o crypto/dh/libcrypto-lib-dh_key.o crypto/dh/dh_key.c
+206861-ccache aarch64-openwrt-linux-musl-gcc  -I. -Iinclude -Iproviders/common/include -Iproviders/implementations/include  -DBSAES_ASM -DECP_NISTZ256_ASM -DKECCAK1600_ASM -DMD5_ASM -DOPENSSL_BN_ASM_MONT -DOPENSSL_CPUID_OBJ -DPOLY1305_ASM -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DVPAES_ASM -fPIC -pthread -Wa,--noexecstack -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9=openssl-3.5.9 -ffunction-sections -fdata-sections -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -O3 -DPIC -fPIC -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/usr/lib/engines-3\"" -DMODULESDIR="\"/usr/lib/ossl-modules\"" -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify -MMD -MF crypto/dh/libcrypto-lib-dh_lib.d.tmp -c -o crypto/dh/libcrypto-lib-dh_lib.o crypto/dh/dh_lib.c
+206862-mv -f .deps/pppd-chap.Tpo .deps/pppd-chap.Po
+206863-ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I../pppd/plugins/pppoe  -DSYSCONFDIR=\"/etc\" -DPPPD_RUNTIME_DIR='"/var/run/pppd"' -DPPPD_LOGFILE_DIR='"/var/log/ppp"' -DSYSTEM_CA_PATH='"/etc/ssl/certs"'   -DPPPD_PLUGIN_DIR='"/usr/lib/pppd/2.5.3"'     -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify   -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3=ppp-2.5.3 -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -DPIC -fPIC -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro  -MT pppd-demand.o -MD -MP -MF .deps/pppd-demand.Tpo -c -o pppd-demand.o `test -f 'demand.c' || echo './'`demand.c
+206864-mv -f .deps/pppd-demand.Tpo .deps/pppd-demand.Po
+206865-ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I../pppd/plugins/pppoe  -DSYSCONFDIR=\"/etc\" -DPPPD_RUNTIME_DIR='"/var/run/pppd"' -DPPPD_LOGFILE_DIR='"/var/log/ppp"' -DSYSTEM_CA_PATH='"/etc/ssl/certs"'   -DPPPD_PLUGIN_DIR='"/usr/lib/pppd/2.5.3"'     -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify   -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3=ppp-2.5.3 -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -DPIC -fPIC -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro  -MT pppd-eap.o -MD -MP -MF .deps/pppd-eap.Tpo -c -o pppd-eap.o `test -f 'eap.c' || echo './'`eap.c
+206866-  CC [M]  ecm_tracker.o
+206867-ccache aarch64-openwrt-linux-musl-gcc  -I. -Iinclude -Iproviders/common/include -Iproviders/implementations/include  -DBSAES_ASM -DECP_NISTZ256_ASM -DKECCAK1600_ASM -DMD5_ASM -DOPENSSL_BN_ASM_MONT -DOPENSSL_CPUID_OBJ -DPOLY1305_ASM -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DVPAES_ASM -fPIC -pthread -Wa,--noexecstack -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9=openssl-3.5.9 -ffunction-sections -fdata-sections -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -O3 -DPIC -fPIC -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/usr/lib/engines-3\"" -DMODULESDIR="\"/usr/lib/ossl-modules\"" -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify -MMD -MF crypto/dh/libcrypto-lib-dh_meth.d.tmp -c -o crypto/dh/libcrypto-lib-dh_meth.o crypto/dh/dh_meth.c
+206868-mv -f .deps/pppd-eap.Tpo .deps/pppd-eap.Po
+206869-ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I../pppd/plugins/pppoe  -DSYSCONFDIR=\"/etc\" -DPPPD_RUNTIME_DIR='"/var/run/pppd"' -DPPPD_LOGFILE_DIR='"/var/log/ppp"' -DSYSTEM_CA_PATH='"/etc/ssl/certs"'   -DPPPD_PLUGIN_DIR='"/usr/lib/pppd/2.5.3"'     -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify   -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3=ppp-2.5.3 -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -DPIC -fPIC -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro  -MT pppd-ecp.o -MD -MP -MF .deps/pppd-ecp.Tpo -c -o pppd-ecp.o `test -f 'ecp.c' || echo './'`ecp.c
+206870-mv -f .deps/pppd-ecp.Tpo .deps/pppd-ecp.Po
+206871-ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I../pppd/plugins/pppoe  -DSYSCONFDIR=\"/etc\" -DPPPD_RUNTIME_DIR='"/var/run/pppd"' -DPPPD_LOGFILE_DIR='"/var/log/ppp"' -DSYSTEM_CA_PATH='"/etc/ssl/certs"'   -DPPPD_PLUGIN_DIR='"/usr/lib/pppd/2.5.3"'     -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify   -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3=ppp-2.5.3 -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -DPIC -fPIC -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro  -MT pppd-fsm.o -MD -MP -MF .deps/pppd-fsm.Tpo -c -o pppd-fsm.o `test -f 'fsm.c' || echo './'`fsm.c
+206872-ccache aarch64-openwrt-linux-musl-gcc  -I. -Iinclude -Iproviders/common/include -Iproviders/implementations/include  -DBSAES_ASM -DECP_NISTZ256_ASM -DKECCAK1600_ASM -DMD5_ASM -DOPENSSL_BN_ASM_MONT -DOPENSSL_CPUID_OBJ -DPOLY1305_ASM -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DVPAES_ASM -fPIC -pthread -Wa,--noexecstack -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9=openssl-3.5.9 -ffunction-sections -fdata-sections -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -O3 -DPIC -fPIC -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/usr/lib/engines-3\"" -DMODULESDIR="\"/usr/lib/ossl-modules\"" -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify -MMD -MF crypto/dh/libcrypto-lib-dh_pmeth.d.tmp -c -o crypto/dh/libcrypto-lib-dh_pmeth.o crypto/dh/dh_pmeth.c
+206873-mv -f .deps/pppd-fsm.Tpo .deps/pppd-fsm.Po
+206874-ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I../pppd/plugins/pppoe  -DSYSCONFDIR=\"/etc\" -DPPPD_RUNTIME_DIR='"/var/run/pppd"' -DPPPD_LOGFILE_DIR='"/var/log/ppp"' -DSYSTEM_CA_PATH='"/etc/ssl/certs"'   -DPPPD_PLUGIN_DIR='"/usr/lib/pppd/2.5.3"'     -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify   -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3=ppp-2.5.3 -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -DPIC -fPIC -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro  -MT pppd-ipcp.o -MD -MP -MF .deps/pppd-ipcp.Tpo -c -o pppd-ipcp.o `test -f 'ipcp.c' || echo './'`ipcp.c
+206875-mv -f .deps/pppd-ipcp.Tpo .deps/pppd-ipcp.Po
+206876-ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I../pppd/plugins/pppoe  -DSYSCONFDIR=\"/etc\" -DPPPD_RUNTIME_DIR='"/var/run/pppd"' -DPPPD_LOGFILE_DIR='"/var/log/ppp"' -DSYSTEM_CA_PATH='"/etc/ssl/certs"'   -DPPPD_PLUGIN_DIR='"/usr/lib/pppd/2.5.3"'     -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify   -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3=ppp-2.5.3 -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -DPIC -fPIC -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro  -MT pppd-lcp.o -MD -MP -MF .deps/pppd-lcp.Tpo -c -o pppd-lcp.o `test -f 'lcp.c' || echo './'`lcp.c
+206877-ccache aarch64-openwrt-linux-musl-gcc  -I. -Iinclude -Iproviders/common/include -Iproviders/implementations/include  -DBSAES_ASM -DECP_NISTZ256_ASM -DKECCAK1600_ASM -DMD5_ASM -DOPENSSL_BN_ASM_MONT -DOPENSSL_CPUID_OBJ -DPOLY1305_ASM -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DVPAES_ASM -fPIC -pthread -Wa,--noexecstack -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9=openssl-3.5.9 -ffunction-sections -fdata-sections -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -O3 -DPIC -fPIC -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/usr/lib/engines-3\"" -DMODULESDIR="\"/usr/lib/ossl-modules\"" -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify -MMD -MF crypto/dh/libcrypto-lib-dh_prn.d.tmp -c -o crypto/dh/libcrypto-lib-dh_prn.o crypto/dh/dh_prn.c
+206878-ccache aarch64-openwrt-linux-musl-gcc  -I. -Iinclude -Iproviders/common/include -Iproviders/implementations/include  -DBSAES_ASM -DECP_NISTZ256_ASM -DKECCAK1600_ASM -DMD5_ASM -DOPENSSL_BN_ASM_MONT -DOPENSSL_CPUID_OBJ -DPOLY1305_ASM -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DVPAES_ASM -fPIC -pthread -Wa,--noexecstack -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9=openssl-3.5.9 -ffunction-sections -fdata-sections -Wformat -Werror=format-security -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro -O3 -DPIC -fPIC -DOPENSSL_USE_NODELETE -DOPENSSL_PIC -DOPENSSLDIR="\"/etc/ssl\"" -DENGINESDIR="\"/usr/lib/engines-3\"" -DMODULESDIR="\"/usr/lib/ossl-modules\"" -DOPENSSL_BUILDING_OPENSSL -DNDEBUG -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify -MMD -MF crypto/dh/libcrypto-lib-dh_rfc5114.d.tmp -c -o crypto/dh/libcrypto-lib-dh_rfc5114.o crypto/dh/dh_rfc5114.c
+206879-mv -f .deps/pppd-lcp.Tpo .deps/pppd-lcp.Po
+206880-ccache aarch64-openwrt-linux-musl-gcc -DHAVE_CONFIG_H -I. -I../pppd/plugins/pppoe  -DSYSCONFDIR=\"/etc\" -DPPPD_RUNTIME_DIR='"/var/run/pppd"' -DPPPD_LOGFILE_DIR='"/var/log/ppp"' -DSYSTEM_CA_PATH='"/etc/ssl/certs"'   -DPPPD_PLUGIN_DIR='"/usr/lib/pppd/2.5.3"'     -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/usr/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include -I/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/toolchain-aarch64_cortex-a53_gcc-13.3.0_musl/include/fortify   -Os -pipe -mcpu=cortex-a53 -fno-caller-saves -fno-plt -fhonour-copts -fmacro-prefix-map=/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/linux-qualcommax_ipq807x/ppp-default/ppp-2.5.3=ppp-2.5.3 -ffunction-sections -fdata-sections -flto=auto -fno-fat-lto-objects -Wformat -Werror=format-security -DPIC -fPIC -fstack-protector -D_FORTIFY_SOURCE=1 -Wl,-z,now -Wl,-z,relro  -MT pppd-magic.o -MD -MP -MF .deps/pppd-magic.Tpo -c -o pppd-magic.o `test -f 'magic.c' || echo './'`magic.c
+206881-mv -f .deps/pppd-magic.Tpo .deps/pppd-magic.Po
 --
-210599-touch /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9/.pkgdir/openssl-util.installed
-210600-mkdir -p /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
-210601-SHELL= flock /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9/.pkgdir/libopenssl-conf/. /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
-210602-touch /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.libopenssl-conf_installed
-210603-echo "libopenssl-conf" >> /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/openssl.default.install
-210604-mkdir -p /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
-210605-SHELL= flock /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9/.pkgdir/openssl-util/. /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
-210606-touch /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.openssl-util_installed
-210607-echo "openssl-util" >> /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/openssl.default.install
-210608-make[3]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/package/libs/openssl'
-210609-time: package/libs/openssl/compile#219.53#30.65#107.94
-210610-make[2]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt'
-210611:make[1]: *** [package/Makefile:165: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.package_compile] Error 2
-210612-make[1]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt'
-210613-make: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/include/toplevel.mk:231: world] Error 2
+210774-touch /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9/.pkgdir/openssl-util.installed
+210775-mkdir -p /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+210776-SHELL= flock /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9/.pkgdir/libopenssl-conf/. /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+210777-touch /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.libopenssl-conf_installed
+210778-echo "libopenssl-conf" >> /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/openssl.default.install
+210779-mkdir -p /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp
+210780-SHELL= flock /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/tmp/.root-copy.flock -c 'cp -fpR /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/build_dir/target-aarch64_cortex-a53_musl/openssl-3.5.9/.pkgdir/openssl-util/. /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/'
+210781-touch /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.openssl-util_installed
+210782-echo "openssl-util" >> /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/openssl.default.install
+210783-make[3]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/package/libs/openssl'
+210784-time: package/libs/openssl/compile#251.09#58.12#155.74
+210785-make[2]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt'
+210786:make[1]: *** [package/Makefile:165: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.package_compile] Error 2
+210787-make[1]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt'
+210788-make: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/include/toplevel.mk:231: world] Error 2
 
 === build.log 尾部 800 行 ===
 	crypto/sha/libcrypto-shlib-sha512.o \
@@ -1070,80 +1075,94 @@ SHELL= flock /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/tmp/.root
 touch /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/root-qualcommax/stamp/.openssl-util_installed
 echo "openssl-util" >> /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/pkginfo/openssl.default.install
 make[3]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/package/libs/openssl'
-time: package/libs/openssl/compile#219.53#30.65#107.94
+time: package/libs/openssl/compile#251.09#58.12#155.74
 make[2]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt'
 make[1]: *** [package/Makefile:165: /home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/staging_dir/target-aarch64_cortex-a53_musl/stamp/.package_compile] Error 2
 make[1]: Leaving directory '/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt'
 make: *** [/home/runner/work/er2260t-openwrt/er2260t-openwrt/openwrt/include/toplevel.mk:231: world] Error 2
 
 === 磁盘监控（每分钟）===
-2026-12-10T08:22:56+08:00 /dev/mapper/cow-root  145G   27G  118G  19% /
-2026-12-10T08:23:56+08:00 /dev/mapper/cow-root  145G   27G  118G  19% /
-2026-12-10T08:24:56+08:00 /dev/mapper/cow-root  145G   28G  118G  19% /
-2026-12-10T08:25:56+08:00 /dev/mapper/cow-root  145G   28G  117G  19% /
-2026-12-10T08:26:56+08:00 /dev/mapper/cow-root  145G   28G  117G  19% /
-2026-12-10T08:27:56+08:00 /dev/mapper/cow-root  145G   28G  117G  19% /
-2026-12-10T08:28:56+08:00 /dev/mapper/cow-root  145G   28G  117G  19% /
-2026-12-10T08:29:56+08:00 /dev/mapper/cow-root  145G   28G  117G  19% /
-2026-12-10T08:30:56+08:00 /dev/mapper/cow-root  145G   28G  117G  19% /
-2026-12-10T08:31:56+08:00 /dev/mapper/cow-root  145G   28G  117G  20% /
-2026-12-10T08:32:56+08:00 /dev/mapper/cow-root  145G   28G  117G  20% /
-2026-12-10T08:33:56+08:00 /dev/mapper/cow-root  145G   29G  117G  20% /
-2026-12-10T08:34:56+08:00 /dev/mapper/cow-root  145G   29G  116G  20% /
-2026-12-10T08:35:56+08:00 /dev/mapper/cow-root  145G   29G  116G  20% /
-2026-12-10T08:36:56+08:00 /dev/mapper/cow-root  145G   30G  115G  21% /
-2026-12-10T08:37:56+08:00 /dev/mapper/cow-root  145G   30G  115G  21% /
-2026-12-10T08:38:56+08:00 /dev/mapper/cow-root  145G   31G  115G  21% /
-2026-12-10T08:39:56+08:00 /dev/mapper/cow-root  145G   31G  115G  21% /
-2026-12-10T08:40:56+08:00 /dev/mapper/cow-root  145G   31G  115G  21% /
-2026-12-10T08:41:56+08:00 /dev/mapper/cow-root  145G   31G  115G  21% /
-2026-12-10T08:42:56+08:00 /dev/mapper/cow-root  145G   31G  114G  21% /
-2026-12-10T08:43:56+08:00 /dev/mapper/cow-root  145G   31G  114G  21% /
-2026-12-10T08:44:56+08:00 /dev/mapper/cow-root  145G   31G  114G  21% /
-2026-12-10T08:45:56+08:00 /dev/mapper/cow-root  145G   33G  112G  23% /
-2026-12-10T08:46:56+08:00 /dev/mapper/cow-root  145G   33G  112G  23% /
-2026-12-10T08:47:56+08:00 /dev/mapper/cow-root  145G   33G  112G  23% /
-2026-12-10T08:48:56+08:00 /dev/mapper/cow-root  145G   33G  112G  23% /
-2026-12-10T08:49:56+08:00 /dev/mapper/cow-root  145G   33G  112G  23% /
-2026-12-10T08:50:56+08:00 /dev/mapper/cow-root  145G   33G  112G  23% /
-2026-12-10T08:51:56+08:00 /dev/mapper/cow-root  145G   33G  112G  23% /
-2026-12-10T08:52:56+08:00 /dev/mapper/cow-root  145G   35G  110G  25% /
-2026-12-10T08:53:56+08:00 /dev/mapper/cow-root  145G   35G  110G  25% /
-2026-12-10T08:54:56+08:00 /dev/mapper/cow-root  145G   35G  110G  25% /
-2026-12-10T08:55:56+08:00 /dev/mapper/cow-root  145G   35G  110G  25% /
-2026-12-10T08:56:56+08:00 /dev/mapper/cow-root  145G   35G  110G  25% /
-2026-12-10T08:57:56+08:00 /dev/mapper/cow-root  145G   35G  110G  25% /
-2026-12-10T08:58:56+08:00 /dev/mapper/cow-root  145G   35G  110G  25% /
-2026-12-10T08:59:56+08:00 /dev/mapper/cow-root  145G   35G  110G  25% /
-2026-12-10T09:00:56+08:00 /dev/mapper/cow-root  145G   35G  110G  25% /
-2026-12-10T09:01:56+08:00 /dev/mapper/cow-root  145G   35G  110G  25% /
-2026-12-10T09:02:56+08:00 /dev/mapper/cow-root  145G   35G  110G  25% /
-2026-12-10T09:03:56+08:00 /dev/mapper/cow-root  145G   36G  109G  25% /
-2026-12-10T09:04:56+08:00 /dev/mapper/cow-root  145G   36G  109G  25% /
-2026-12-10T09:05:56+08:00 /dev/mapper/cow-root  145G   36G  109G  25% /
-2026-12-10T09:06:56+08:00 /dev/mapper/cow-root  145G   37G  108G  26% /
-2026-12-10T09:07:56+08:00 /dev/mapper/cow-root  145G   38G  107G  26% /
-2026-12-10T09:08:56+08:00 /dev/mapper/cow-root  145G   38G  107G  27% /
-2026-12-10T09:09:56+08:00 /dev/mapper/cow-root  145G   39G  107G  27% /
-2026-12-10T09:10:56+08:00 /dev/mapper/cow-root  145G   38G  107G  27% /
-2026-12-10T09:11:56+08:00 /dev/mapper/cow-root  145G   39G  106G  27% /
-2026-12-10T09:12:56+08:00 /dev/mapper/cow-root  145G   40G  105G  28% /
-2026-12-10T09:13:56+08:00 /dev/mapper/cow-root  145G   41G  104G  29% /
-2026-12-10T09:14:56+08:00 /dev/mapper/cow-root  145G   42G  104G  29% /
-2026-12-10T09:15:56+08:00 /dev/mapper/cow-root  145G   41G  104G  29% /
-2026-12-10T09:16:56+08:00 /dev/mapper/cow-root  145G   42G  104G  29% /
-2026-12-10T09:17:56+08:00 /dev/mapper/cow-root  145G   41G  104G  29% /
-2026-12-10T09:18:56+08:00 /dev/mapper/cow-root  145G   43G  102G  30% /
-2026-12-10T09:19:56+08:00 /dev/mapper/cow-root  145G   43G  102G  30% /
-2026-12-10T09:20:56+08:00 /dev/mapper/cow-root  145G   44G  102G  30% /
-2026-12-10T09:21:56+08:00 /dev/mapper/cow-root  145G   44G  101G  31% /
-2026-12-10T09:22:56+08:00 /dev/mapper/cow-root  145G   44G  101G  31% /
-2026-12-10T09:23:56+08:00 /dev/mapper/cow-root  145G   44G  101G  31% /
-2026-12-10T09:24:56+08:00 /dev/mapper/cow-root  145G   45G  101G  31% /
-2026-12-10T09:25:56+08:00 /dev/mapper/cow-root  145G   45G  100G  31% /
+2026-12-10T12:30:06+08:00 /dev/root       145G   31G  115G  21% /
+2026-12-10T12:31:06+08:00 /dev/root       145G   31G  115G  21% /
+2026-12-10T12:32:06+08:00 /dev/root       145G   31G  114G  21% /
+2026-12-10T12:33:06+08:00 /dev/root       145G   31G  114G  22% /
+2026-12-10T12:34:06+08:00 /dev/root       145G   31G  114G  22% /
+2026-12-10T12:35:06+08:00 /dev/root       145G   31G  114G  22% /
+2026-12-10T12:36:06+08:00 /dev/root       145G   31G  114G  22% /
+2026-12-10T12:37:06+08:00 /dev/root       145G   31G  114G  22% /
+2026-12-10T12:38:06+08:00 /dev/root       145G   31G  114G  22% /
+2026-12-10T12:39:06+08:00 /dev/root       145G   31G  114G  22% /
+2026-12-10T12:40:06+08:00 /dev/root       145G   31G  114G  22% /
+2026-12-10T12:41:06+08:00 /dev/root       145G   32G  114G  22% /
+2026-12-10T12:42:06+08:00 /dev/root       145G   32G  113G  22% /
+2026-12-10T12:43:06+08:00 /dev/root       145G   32G  113G  22% /
+2026-12-10T12:44:06+08:00 /dev/root       145G   32G  113G  23% /
+2026-12-10T12:45:06+08:00 /dev/root       145G   32G  113G  23% /
+2026-12-10T12:46:06+08:00 /dev/root       145G   33G  113G  23% /
+2026-12-10T12:47:06+08:00 /dev/root       145G   33G  112G  23% /
+2026-12-10T12:48:06+08:00 /dev/root       145G   33G  112G  23% /
+2026-12-10T12:49:06+08:00 /dev/root       145G   34G  111G  24% /
+2026-12-10T12:50:06+08:00 /dev/root       145G   34G  111G  24% /
+2026-12-10T12:51:06+08:00 /dev/root       145G   34G  111G  24% /
+2026-12-10T12:52:06+08:00 /dev/root       145G   34G  111G  24% /
+2026-12-10T12:53:06+08:00 /dev/root       145G   34G  111G  24% /
+2026-12-10T12:54:06+08:00 /dev/root       145G   34G  111G  24% /
+2026-12-10T12:55:06+08:00 /dev/root       145G   34G  111G  24% /
+2026-12-10T12:56:07+08:00 /dev/root       145G   34G  111G  24% /
+2026-12-10T12:57:07+08:00 /dev/root       145G   36G  109G  25% /
+2026-12-10T12:58:07+08:00 /dev/root       145G   36G  109G  25% /
+2026-12-10T12:59:07+08:00 /dev/root       145G   36G  109G  25% /
+2026-12-10T13:00:07+08:00 /dev/root       145G   36G  109G  25% /
+2026-12-10T13:01:07+08:00 /dev/root       145G   36G  109G  25% /
+2026-12-10T13:02:07+08:00 /dev/root       145G   36G  109G  25% /
+2026-12-10T13:03:07+08:00 /dev/root       145G   36G  109G  25% /
+2026-12-10T13:04:07+08:00 /dev/root       145G   37G  109G  26% /
+2026-12-10T13:05:07+08:00 /dev/root       145G   39G  107G  27% /
+2026-12-10T13:06:07+08:00 /dev/root       145G   39G  107G  27% /
+2026-12-10T13:07:07+08:00 /dev/root       145G   39G  107G  27% /
+2026-12-10T13:08:07+08:00 /dev/root       145G   39G  107G  27% /
+2026-12-10T13:09:07+08:00 /dev/root       145G   39G  107G  27% /
+2026-12-10T13:10:07+08:00 /dev/root       145G   39G  107G  27% /
+2026-12-10T13:11:07+08:00 /dev/root       145G   39G  107G  27% /
+2026-12-10T13:12:07+08:00 /dev/root       145G   39G  107G  27% /
+2026-12-10T13:13:07+08:00 /dev/root       145G   39G  107G  27% /
+2026-12-10T13:14:07+08:00 /dev/root       145G   39G  107G  27% /
+2026-12-10T13:15:07+08:00 /dev/root       145G   39G  106G  27% /
+2026-12-10T13:16:07+08:00 /dev/root       145G   39G  106G  27% /
+2026-12-10T13:17:07+08:00 /dev/root       145G   39G  106G  27% /
+2026-12-10T13:18:07+08:00 /dev/root       145G   39G  106G  27% /
+2026-12-10T13:19:07+08:00 /dev/root       145G   39G  106G  27% /
+2026-12-10T13:20:07+08:00 /dev/root       145G   39G  106G  27% /
+2026-12-10T13:21:07+08:00 /dev/root       145G   39G  106G  27% /
+2026-12-10T13:22:07+08:00 /dev/root       145G   40G  106G  28% /
+2026-12-10T13:23:07+08:00 /dev/root       145G   41G  104G  28% /
+2026-12-10T13:24:07+08:00 /dev/root       145G   41G  104G  29% /
+2026-12-10T13:25:07+08:00 /dev/root       145G   41G  104G  29% /
+2026-12-10T13:26:07+08:00 /dev/root       145G   42G  104G  29% /
+2026-12-10T13:27:07+08:00 /dev/root       145G   42G  103G  29% /
+2026-12-10T13:28:07+08:00 /dev/root       145G   42G  104G  29% /
+2026-12-10T13:29:07+08:00 /dev/root       145G   42G  103G  29% /
+2026-12-10T13:30:07+08:00 /dev/root       145G   43G  102G  30% /
+2026-12-10T13:31:07+08:00 /dev/root       145G   44G  101G  31% /
+2026-12-10T13:32:07+08:00 /dev/root       145G   45G  101G  31% /
+2026-12-10T13:33:07+08:00 /dev/root       145G   45G  100G  31% /
+2026-12-10T13:34:07+08:00 /dev/root       145G   44G  101G  31% /
+2026-12-10T13:35:07+08:00 /dev/root       145G   45G  100G  31% /
+2026-12-10T13:36:07+08:00 /dev/root       145G   45G  100G  31% /
+2026-12-10T13:37:07+08:00 /dev/root       145G   45G  101G  31% /
+2026-12-10T13:38:07+08:00 /dev/root       145G   45G  100G  32% /
+2026-12-10T13:39:07+08:00 /dev/root       145G   46G   99G  32% /
+2026-12-10T13:40:07+08:00 /dev/root       145G   46G   99G  32% /
+2026-12-10T13:41:07+08:00 /dev/root       145G   46G   99G  32% /
+2026-12-10T13:42:07+08:00 /dev/root       145G   47G   98G  33% /
+2026-12-10T13:43:07+08:00 /dev/root       145G   47G   98G  33% /
+2026-12-10T13:44:07+08:00 /dev/root       145G   48G   98G  33% /
+2026-12-10T13:45:07+08:00 /dev/root       145G   48G   97G  33% /
+2026-12-10T13:46:07+08:00 /dev/root       145G   48G   97G  34% /
+2026-12-10T13:47:07+08:00 /dev/root       145G   48G   97G  34% /
 
 === 当前磁盘 ===
-Filesystem            Size  Used Avail Use% Mounted on
-/dev/mapper/cow-root  145G   45G  100G  31% /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/root       145G   48G   97G  34% /
 
 === dmesg 尾部（看 OOM / IO 错误）===
