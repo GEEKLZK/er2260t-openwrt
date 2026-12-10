@@ -240,6 +240,23 @@ jobs:
               exit 1
             fi
           done
+          # libustream 的 openssl / mbedtls 变体都提供 /lib/libustream-ssl.so，
+          # 同时选中会在 package/install 阶段撞 check_data_file_clashes 导致整套失败，
+          # 这里保证最终只剩一个（保留 mbedtls：lean 默认、体积更小）。
+          if grep -q '^CONFIG_PACKAGE_libustream-openssl.*=y' .config && grep -q '^CONFIG_PACKAGE_libustream-mbedtls.*=y' .config; then
+            echo "::warning::两个 libustream 变体同时选中，保留 mbedtls"
+            for v in $(grep -o '^CONFIG_PACKAGE_libustream-openssl[^=]*' .config); do
+              scripts/config --file .config --disable "${v#CONFIG_}"
+            done
+            make defconfig
+          fi
+          echo "=== libustream 变体 ==="
+          grep -E '^CONFIG_(PACKAGE|DEFAULT)_libustream' .config || true
+          n=$(grep -c '^CONFIG_PACKAGE_libustream-[a-z0-9]*20201210=y' .config || true)
+          if [ "${n:-0}" -gt 1 ]; then
+            echo "::error::仍有 ${n} 个 libustream 变体，必然撞文件冲突"
+            exit 1
+          fi
           echo "=== 仍启用的 qca/nss 包 ==="
           grep -E "^CONFIG_PACKAGE_(kmod-)?qca|^CONFIG_PACKAGE_qca-ssdk|^CONFIG_PACKAGE_kmod-nss" .config || true
 
