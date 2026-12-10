@@ -62,12 +62,12 @@ echo "[port] OK"
 # 5. pin kernel to 6.12 LTS (lean KERNEL_TESTING): the NSS userland packages
 #    (qca-mcs / qca-nss-clients qdisc / qca-nss-crypto) still use pre-6.14 timer
 #    APIs (from_timer / del_timer / try_to_del_timer_sync) that 6.18 has removed.
-QM=target/linux/qualcommax/Makefile
-if [ -f "$QM" ]; then
-	if grep -q '^KERNEL_PATCHVER:=6\.18' "$QM"; then
-		sed -i 's/^KERNEL_PATCHVER:=6\.18/KERNEL_PATCHVER:=6.12/' "$QM"
-		echo "[port] kernel pinned to 6.12 LTS"
-	fi
-	grep -n '^KERNEL_PATCHVER' "$QM" || true
-	grep -n '^KERNEL_TESTING_PATCHVER' "$QM" || true
+QM="$TREE/target/linux/qualcommax/Makefile"
+if [ ! -f "$QM" ]; then
+	echo "[port] ERROR: $QM not found" >&2
+	exit 1
 fi
+sed -i 's/^KERNEL_PATCHVER:=.*/KERNEL_PATCHVER:=6.12/' "$QM"
+grep -q '^KERNEL_PATCHVER:=6.12' "$QM" || { echo "[port] ERROR: kernel pin failed" >&2; exit 1; }
+echo "[port] kernel pinned to 6.12 LTS"
+grep -n '^KERNEL_PATCHVER' "$QM" || true
