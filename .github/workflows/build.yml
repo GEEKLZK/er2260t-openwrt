@@ -222,10 +222,11 @@ jobs:
           # 它是可选模块，kmod-qca-nss-ecm 只在其被选中时才软依赖，故强制关闭。
           # qca-nss-crypto 在 6.18 上找不到 nss_api_if.h（nss-drv 的头文件安装路径不匹配），
           # macsec / cfi-cryptoapi 会连带拉进 crypto，均为可选加速模块，一并关闭。
-          scripts/config --file .config --disable PACKAGE_kmod-qca-mcs || true
-          scripts/config --file .config --disable PACKAGE_qca-nss-crypto || true
-          scripts/config --file .config --disable PACKAGE_kmod-qca-nss-cfi-cryptoapi || true
-          scripts/config --file .config --disable PACKAGE_kmod-qca-nss-macsec || true
+          # 注意：lean 的 scripts/config 是个目录（不是可执行文件），必须直接改 .config。
+          for bad in kmod-qca-mcs qca-nss-crypto kmod-qca-nss-cfi-cryptoapi kmod-qca-nss-macsec; do
+            sed -i "\|^CONFIG_PACKAGE_${bad}=|d" .config
+            echo "# CONFIG_PACKAGE_${bad} is not set" >> .config
+          done
           make defconfig
 
           echo "=== 内核版本（qualcommax Makefile）==="
@@ -246,7 +247,8 @@ jobs:
           if grep -q '^CONFIG_PACKAGE_libustream-openssl.*=y' .config && grep -q '^CONFIG_PACKAGE_libustream-mbedtls.*=y' .config; then
             echo "::warning::两个 libustream 变体同时选中，保留 mbedtls"
             for v in $(grep -o '^CONFIG_PACKAGE_libustream-openssl[^=]*' .config); do
-              scripts/config --file .config --disable "${v#CONFIG_}"
+              sed -i "\|^${v}=|d" .config
+              echo "# ${v} is not set" >> .config
             done
             make defconfig
           fi
