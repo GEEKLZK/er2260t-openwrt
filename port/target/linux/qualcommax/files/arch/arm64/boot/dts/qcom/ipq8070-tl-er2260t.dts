@@ -524,73 +524,50 @@
 		device_type = "network";
 		compatible = "qcom,nss-dp";
 		qcom,id = <1>;
-		reg = <0x3a001000 0x200>;
 		qcom,mactype = <0>;
-		local-mac-address = [000000000000];
-		qcom,link-poll = <1>;
-		qcom,phy-mdio-addr = <0>;
-		phy-mode = "sgmii";
-		mdio-bus = <&mdio>;
+		phy-handle = <&phy0>;
+		label = "lan1";
+		status = "okay";
 	};
+
 	dp2: dp2 {
 		device_type = "network";
 		compatible = "qcom,nss-dp";
 		qcom,id = <2>;
-		reg = <0x3a001200 0x200>;
 		qcom,mactype = <0>;
-		local-mac-address = [000000000000];
-		qcom,link-poll = <1>;
-		qcom,phy-mdio-addr = <1>;
-		phy-mode = "sgmii";
-		mdio-bus = <&mdio>;
+		phy-handle = <&phy1>;
+		label = "lan2";
+		status = "okay";
 	};
+
 	dp3: dp3 {
 		device_type = "network";
 		compatible = "qcom,nss-dp";
 		qcom,id = <3>;
-		reg = <0x3a001400 0x200>;
 		qcom,mactype = <0>;
-		local-mac-address = [000000000000];
-		qcom,link-poll = <1>;
-		qcom,phy-mdio-addr = <2>;
-		phy-mode = "sgmii";
-		mdio-bus = <&mdio>;
+		phy-handle = <&phy2>;
+		label = "lan3";
+		status = "okay";
 	};
+
 	dp4: dp4 {
 		device_type = "network";
 		compatible = "qcom,nss-dp";
 		qcom,id = <4>;
-		reg = <0x3a001600 0x200>;
 		qcom,mactype = <0>;
-		local-mac-address = [000000000000];
-		qcom,link-poll = <1>;
-		qcom,phy-mdio-addr = <3>;
-		phy-mode = "sgmii";
-		mdio-bus = <&mdio>;
+		phy-handle = <&phy3>;
+		label = "lan4";
+		status = "okay";
 	};
+
 	dp5: dp5 {
 		device_type = "network";
 		compatible = "qcom,nss-dp";
 		qcom,id = <5>;
-		reg = <0x3a001800 0x200>;
 		qcom,mactype = <1>;
-		local-mac-address = [000000000000];
-		qcom,link-poll = <1>;
-		qcom,phy-mdio-addr = <29>;
-		phy-mode = "sgmii";
-		mdio-bus = <&mdio>;
-	};
-	dp6: dp6 {
-		device_type = "network";
-		compatible = "qcom,nss-dp";
-		qcom,id = <6>;
-		reg = <0x3a007000 0x3fff>;
-		qcom,mactype = <1>;
-		local-mac-address = [000000000000];
-		qcom,link-poll = <1>;
-		qcom,phy-mdio-addr = <30>;
-		phy-mode = "sgmii";
-		mdio-bus = <&mdio>;
+		phy-handle = <&phy4>;
+		label = "10g-1";
+		status = "okay";
 	};
 	
 	nss-macsec1 {
@@ -665,4 +642,13 @@
 
 &usb_0 {
 	status = "okay";
+};
+&edma {
+	status = "okay";
+};
+
+&dp6_syn {
+	status = "okay";
+	phy-handle = <&phy5>;
+	label = "10g-2";
 };
