@@ -156,7 +156,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: openwrt/dl
-          key: dl-${{ needs.resolve.outputs.repo }}-${{ needs.resolve.outputs.branch }}-${{ needs.resolve.outputs.target }}-${{ github.run_id }}
+          key: dl-${{ needs.resolve.outputs.repo }}-${{ needs.resolve.outputs.branch }}-${{ needs.resolve.outputs.target }}-${{ hashFiles('configs/tl-er2260t.seed') }}
           restore-keys: |
             dl-${{ needs.resolve.outputs.repo }}-${{ needs.resolve.outputs.branch }}-${{ needs.resolve.outputs.target }}-
 
@@ -166,7 +166,20 @@ jobs:
           B: ${{ needs.resolve.outputs.branch }}
         run: |
           set -e
+          # actions/cache 会把上次的 dl 恢复成 openwrt/dl，导致目录已存在、clone 失败。
+          # 先把 dl 挪开，clone 完再放回去。
+          if [ -d openwrt/dl ]; then
+            mkdir -p /tmp/dlcache
+            mv openwrt/dl /tmp/dlcache/dl
+          fi
+          rm -rf openwrt
           git clone --depth 1 ${B:+-b "$B"} "https://github.com/$R.git" openwrt
+          if [ -d /tmp/dlcache/dl ]; then
+            mkdir -p openwrt/dl
+            mv /tmp/dlcache/dl/. openwrt/dl/ 2>/dev/null || true
+            rm -rf /tmp/dlcache
+          fi
+          mkdir -p openwrt/dl
           git -C openwrt log -1 --pretty='%h  %ad  %s' --date=short
 
       - name: 应用 TL-ER2260T 移植
