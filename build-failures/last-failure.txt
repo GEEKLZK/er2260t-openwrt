@@ -1,4 +1,4 @@
-run=10 source=coolsnowwolf/lede@d66300c9 2026-12-09
+run=13 source=coolsnowwolf/lede@d56e7fec 2026-12-10
 === 错误行（grep）===
 
 === make 失败点上下文 ===
@@ -9,6 +9,6 @@ run=10 source=coolsnowwolf/lede@d66300c9 2026-12-09
 
 === 当前磁盘 ===
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/root       145G   29G  116G  20% /
+/dev/root       145G   30G  115G  21% /
 
 === dmesg 尾部（看 OOM / IO 错误）===
