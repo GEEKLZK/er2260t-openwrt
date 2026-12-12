@@ -1,0 +1,27 @@
+diff --git a/hal/dp_ops/edma_dp/edma_v1/edma_tx_rx.c b/hal/dp_ops/edma_dp/edma_v1/edma_tx_rx.c
+index a65754f..f306f74 100644
+--- a/hal/dp_ops/edma_dp/edma_v1/edma_tx_rx.c
++++ b/hal/dp_ops/edma_dp/edma_v1/edma_tx_rx.c
+@@ -306,6 +306,10 @@ static uint32_t edma_clean_rx(struct edma_hw *ehw,
+ 			break;
+ 
+ 		rxdesc_desc = EDMA_RXDESC_DESC(rxdesc_ring, cons_idx);
++		if (unlikely(!rxdesc_desc->buffer_addr)) {
++			pr_warn_once("edma: rx desc with null buffer\n");
++			goto next_rx_desc;
++		}
+ 
+ 		/*
+ 		 * Get Rx preheader
+@@ -322,6 +326,11 @@ static uint32_t edma_clean_rx(struct edma_hw *ehw,
+ 				 DMA_FROM_DEVICE);
+ 
+ 		store_index = rxph->opaque;
++		if (unlikely(store_index >= EDMA_RING_SIZE)) {
++			pr_warn_once("edma: bad rx store index %u, drop\n",
++				     store_index);
++			goto next_rx_desc;
++		}
+ 		skb = ehw->rx_skb_store[store_index];
+ 		ehw->rx_skb_store[store_index] = NULL;
+ 		if (unlikely(!skb)) {

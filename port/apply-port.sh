@@ -71,6 +71,16 @@ else
 	echo "[port] WARN: $KC not found, pstore NOT enabled" >&2
 fi
 
+# 3.6 qca-nss-dp EDMA NAPI guard
+#     RX NAPI 可能在 RX ring 还没铺好 buffer 时就跑起来，解引用到垃圾描述符
+#     直接 panic（实测 7.08s，edma_napi+0x29c，故障地址 0x0020302020202140）。
+NP="$TREE/package/qca/qca-nss-dp"
+if [ -d "$NP/patches" ]; then
+	cp "$PORT_DIR/patches/0920-edma-napi-guard.patch" "$NP/patches/"
+	echo "[port] edma napi guard patch installed"
+else
+	echo "[port] WARN: $NP/patches not found" >&2
+fi
 # 4. sanity check
 grep -q 'TARGET_DEVICES += tplink_tl-er2260t' "$MK" || { echo "[port] ERROR: device not registered" >&2; exit 1; }
 echo "[port] OK"
