@@ -55,6 +55,22 @@ else
 	echo "[port] device profile appended to ipq807x.mk"
 fi
 
+# 3.5 kernel pstore/ramoops: capture the panic that kills the first ~50 boots
+KC="$TREE/target/linux/qualcommax/config-6.12"
+if [ -f "$KC" ]; then
+	if ! grep -q '^CONFIG_PSTORE=y' "$KC"; then
+		cat >> "$KC" <<'PSTORE_EOF'
+CONFIG_PSTORE=y
+CONFIG_PSTORE_RAM=y
+CONFIG_PSTORE_CONSOLE=y
+CONFIG_PSTORE_PMSG=y
+PSTORE_EOF
+	fi
+	echo "[port] pstore/ramoops enabled in config-6.12"
+else
+	echo "[port] WARN: $KC not found, pstore NOT enabled" >&2
+fi
+
 # 4. sanity check
 grep -q 'TARGET_DEVICES += tplink_tl-er2260t' "$MK" || { echo "[port] ERROR: device not registered" >&2; exit 1; }
 echo "[port] OK"

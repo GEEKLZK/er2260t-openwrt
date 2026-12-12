@@ -1,0 +1,10 @@
+#!/bin/sh /etc/rc.common
+# Keep one dmesg snapshot per successful boot, in the overlay, so we can tell
+# how many attempts it took before the box finally came up.
+START=99
+STOP=01
+
+boot() {
+	mkdir -p /root/bootlogs
+	dmesg > "/root/bootlogs/boot-$(date +%Y%m%d-%H%M%S).log" 2>/dev/null
+}
