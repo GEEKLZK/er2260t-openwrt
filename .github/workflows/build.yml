@@ -24,6 +24,10 @@ on:
         description: '并发数（留空 = CPU 核数）'
         required: false
         default: ''
+      kernel:
+        description: '内核版本 6.12 / 6.6 / 6.1（留空 = 6.12）'
+        required: false
+        default: ''
   push:
     tags:
       - 'v*'
@@ -183,6 +187,8 @@ jobs:
           git -C openwrt log -1 --pretty='%h  %ad  %s' --date=short
 
       - name: 应用 TL-ER2260T 移植
+        env:
+          KVER: ${{ inputs.kernel || '6.12' }}
         run: |
           set -e
           sh "$GITHUB_WORKSPACE/port/apply-port.sh" openwrt

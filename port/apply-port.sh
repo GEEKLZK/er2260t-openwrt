@@ -83,7 +83,9 @@ if [ ! -f "$QM" ]; then
 	echo "[port] ERROR: $QM not found" >&2
 	exit 1
 fi
-sed -i 's/^KERNEL_PATCHVER:=.*/KERNEL_PATCHVER:=6.12/' "$QM"
-grep -q '^KERNEL_PATCHVER:=6.12' "$QM" || { echo "[port] ERROR: kernel pin failed" >&2; exit 1; }
-echo "[port] kernel pinned to 6.12 LTS"
+KV="${KVER:-6.12}"
+echo "[port] requested kernel version: $KV"
+sed -i "s/^KERNEL_PATCHVER:=.*/KERNEL_PATCHVER:=$KV/" "$QM"
+grep -q "^KERNEL_PATCHVER:=$KV" "$QM" || { echo "[port] ERROR: kernel pin failed ($KV)" >&2; exit 1; }
+echo "[port] kernel pinned to $KV"
 grep -n '^KERNEL_PATCHVER' "$QM" || true
