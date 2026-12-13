@@ -1,0 +1,58 @@
+diff --git a/hal/dp_ops/edma_dp/edma_v1/edma_tx_rx.c b/hal/dp_ops/edma_dp/edma_v1/edma_tx_rx.c
+index a65754f..0f67638 100644
+--- a/hal/dp_ops/edma_dp/edma_v1/edma_tx_rx.c
++++ b/hal/dp_ops/edma_dp/edma_v1/edma_tx_rx.c
+@@ -24,6 +24,8 @@
+ #include "edma_regs.h"
+ #include "nss_dp_dev.h"
+ 
++#define EDMA_SKB_PTR_SANE(p) ((unsigned long)(p) >= 0xffff000000000000UL)
++
+ /*
+  * edma_alloc_rx_buffer()
+  *	Alloc Rx buffers for one RxFill ring
+@@ -173,10 +175,15 @@ uint32_t edma_clean_tx(struct edma_hw *ehw,
+ 		 * buffer address (opaque) of txcmpl
+ 		 */
+ 		store_index = txcmpl->buffer_addr;
++		if (unlikely((unsigned int)store_index >= EDMA_RING_SIZE)) {
++			pr_warn_once("edma: bad tx store index %d (cons %u prod %u)\n",
++				     store_index, cons_idx, prod_idx);
++			goto next_txcmpl_desc;
++		}
+ 		skb = ehw->tx_skb_store[store_index];
+ 		ehw->tx_skb_store[store_index] = NULL;
+ 
+-		if (unlikely(!skb)) {
++		if (unlikely(!skb || !EDMA_SKB_PTR_SANE(skb))) {
+ 			pr_warn("Invalid skb: cons_idx:%u prod_idx:%u status %x\n",
+ 				  cons_idx, prod_idx, txcmpl->status);
+ 			goto next_txcmpl_desc;
+@@ -306,6 +313,10 @@ static uint32_t edma_clean_rx(struct edma_hw *ehw,
+ 			break;
+ 
+ 		rxdesc_desc = EDMA_RXDESC_DESC(rxdesc_ring, cons_idx);
++		if (unlikely(!rxdesc_desc->buffer_addr)) {
++			pr_warn_once("edma: rx desc with null buffer\n");
++			goto next_rx_desc;
++		}
+ 
+ 		/*
+ 		 * Get Rx preheader
+@@ -322,9 +333,15 @@ static uint32_t edma_clean_rx(struct edma_hw *ehw,
+ 				 DMA_FROM_DEVICE);
+ 
+ 		store_index = rxph->opaque;
++		if (unlikely(store_index < 0 ||
++			     store_index >= EDMA_RING_SIZE)) {
++			pr_warn_once("edma: bad rx store index %d (cons %u)\n",
++				     store_index, cons_idx);
++			goto next_rx_desc;
++		}
+ 		skb = ehw->rx_skb_store[store_index];
+ 		ehw->rx_skb_store[store_index] = NULL;
+-		if (unlikely(!skb)) {
++		if (unlikely(!skb || !EDMA_SKB_PTR_SANE(skb))) {
+ 			pr_warn("WARN: empty skb reference in rx_store:%d\n",
+ 					cons_idx);
+ 			goto next_rx_desc;

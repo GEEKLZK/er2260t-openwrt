@@ -308,6 +308,27 @@ jobs:
           make -j"$J" V=s 2>&1 | tee build.log
           cp build.log "$GITHUB_WORKSPACE/build.log" || true
 
+      - name: 反汇编 nss-dp（定位 edma_napi+0x29c）
+        if: always()
+        continue-on-error: true
+        run: |
+          set +e
+          cd openwrt
+          TC=$(ls -d staging_dir/toolchain-*/bin 2>/dev/null | head -1)
+          KO=$(find build_dir -name 'qca-nss-dp.ko' 2>/dev/null | head -1)
+          echo "toolchain=$TC"
+          echo "ko=$KO"
+          [ -n "$TC" ] && [ -n "$KO" ] || { echo "缺工具或 .ko，跳过"; exit 0; }
+          OBJ=$(ls "$TC"/*objdump 2>/dev/null | head -1)
+          echo "objdump=$OBJ"
+          [ -n "$OBJ" ] || { echo "no objdump"; exit 0; }
+          "$OBJ" -d "$KO" > /tmp/nssdp.dis 2>&1
+          wc -l /tmp/nssdp.dis
+          echo "===== edma_napi 反汇编 ====="
+          awk '/<edma_napi>:/{f=1} f{print} f&&/^$/{exit}' /tmp/nssdp.dis | head -300
+          echo "===== edma_clean_rx / clean_tx ====="
+          awk '/<edma_clean_rx>:/{f=1} f{print} f&&/^$/{exit}' /tmp/nssdp.dis | head -80
+
       - name: 提取失败摘要
         if: failure()
         run: |

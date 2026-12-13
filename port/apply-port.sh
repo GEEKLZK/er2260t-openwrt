@@ -71,13 +71,15 @@ else
 	echo "[port] WARN: $KC not found, pstore NOT enabled" >&2
 fi
 
-# 3.6 qca-nss-dp EDMA NAPI guard
-#     RX NAPI 可能在 RX ring 还没铺好 buffer 时就跑起来，解引用到垃圾描述符
-#     直接 panic（实测 7.08s，edma_napi+0x29c，故障地址 0x0020302020202140）。
+# 3.6 qca-nss-dp EDMA 硬化补丁
+#     (a) txcmpl->buffer_addr 未做上界检查就索引 tx_skb_store[128]（OOB 读）
+#     (b) rx 的 store_index 虽有上界检查，但取出的 skb 指针未验合法性
+#     (c) rx 描述符 buffer_addr 为 0 时直接 phys_to_virt(0)
+#     实测崩溃：7.08s，edma_napi+0x29c，ldr x3,[x2,#0x110]，x2=报文内容
 NP="$TREE/package/qca/qca-nss-dp"
 if [ -d "$NP/patches" ]; then
-	cp "$PORT_DIR/patches/0920-edma-napi-guard.patch" "$NP/patches/"
-	echo "[port] edma napi guard patch installed"
+	cp "$PORT_DIR/patches/0920-edma-hardening.patch" "$NP/patches/" || exit 1
+	echo "[port] edma hardening patch installed"
 else
 	echo "[port] WARN: $NP/patches not found" >&2
 fi
